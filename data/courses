@@ -1,0 +1,1549 @@
+[
+  {
+    "course": "MATH",
+    "code": "103",
+    "name": "MATH 103 Theory of Arithmetic",
+    "description": "Analyses of the mathematical issues and methodology underlying elementary mathematics in grades K-5. Topics include sets, arithmetic algorithms, elementary number theory, rational and irrational numbers, measurement, and probability. There is an emphasis on problem solving. Priority registration will be given to students enrolled in teacher education programs leading to certification in elementary or childhood education. Prerequisite: MATH 112 (formerly MATH 012) or equivalent."
+  },
+  {
+    "course": "MATH",
+    "code": "112",
+    "name": "MATH 112 Algebra",
+    "description": "Rapid review of basic techniques of factoring, rational expressions, equations and inequalities; functions and graphs; exponential and logarithm functions; systems of equations; matrices and determinants; polynomials; and the binomial theorem. Prerequisite: 1.5 units of high school algebra and 1 unit of high school geometry."
+  },
+  {
+    "course": "MATH",
+    "code": "115",
+    "name": "MATH 115 Preparation for Calculus",
+    "description": "Reviews trigonometric, rational, exponential, and logarithmic functions; provides a full treatment of limits, definition of derivative, and an introduction to finding area under a curve. Intended for students who need preparation for MATH 220, either because they lack the content background or because they are not prepared for the rigor of a university calculus course. Credit is not given toward graduation for: Credit is not given for both MATH 115 and MATH 114. Credit is not given for MATH 115 if credit for either MATH 220 or MATH 221 has been earned. Prerequisite: MATH 112."
+  },
+  {
+    "course": "MATH",
+    "code": "117",
+    "name": "MATH 117 Elementary Mathematics",
+    "description": "Analyses of the mathematical issues and methodology underlying elementary mathematics in grades 6-8. Topics include the Real number system and field axioms, sequences and series, functions and math modeling with technology, Euclidean and non-Euclidean geometry, probability and statistics. Priority registration will be given to students enrolled in teacher education programs leading to certification in elementary education. Prerequisite: MATH 112 or equivalent."
+  },
+  {
+    "course": "MATH",
+    "code": "181",
+    "name": "MATH 181 A Mathematical World",
+    "description": "Introduction to selected areas of mathematical sciences through application to modeling and solution of problems involving networks, circuits, trees, linear programming, random samples, regression, probability, inference, voting systems, game theory, symmetry and tilings, geometric growth, comparison of algorithms, codes and data management. Prerequisite: Three years of high school mathematics, including two years of algebra and one year of geometry."
+  },
+  {
+    "course": "MATH",
+    "code": "199",
+    "name": "MATH 199 Undergraduate Open Seminar",
+    "description": "Approved for both letter and S/U grading. May be repeated."
+  },
+  {
+    "course": "MATH",
+    "code": "213",
+    "name": "MATH 213 Basic Discrete Mathematics",
+    "description": "[IAI Code: M1905] Beginning course on discrete mathematics, including sets and relations, functions, basic counting techniques, recurrence relations, graphs and trees, and matrix algebra; emphasis throughout is on algorithms and their efficacy. Credit is not given toward graduation for: Credit is not given for both MATH 213 and CS 173. Prerequisite: MATH 220 or MATH 221, or equivalent."
+  },
+  {
+    "course": "MATH",
+    "code": "220",
+    "name": "MATH 220 Calculus",
+    "description": "[IAI Code: M1900-1 and MTH901] First course in calculus and analytic geometry; basic techniques of differentiation and integration with applications including curve sketching; antidifferentation, the Riemann integral, fundamental theorem, exponential and trigonometric functions. Credit is not given toward graduation for: Credit is not given for both MATH 220 and either MATH 221 or MATH 234. Prerequisite: An adequate ALEKS placement score as described at http://math.illinois.edu/ALEKS/, demonstrating knowledge of topics of MATH 115. Students with previous calculus experience should consider MATH 221."
+  },
+  {
+    "course": "MATH",
+    "code": "225",
+    "name": "MATH 225 Introductory Matrix Theory",
+    "description": "Systems of linear equations, matrices and inverses, determinants, and a glimpse at vector spaces, eigenvalues and eigenvectors. Credit is not given for both MATH 225 and any of MATH 125, ASRM 406, or MATH 415. Prerequisite: MATH 220 or MATH 221; or equivalent."
+  },
+  {
+    "course": "MATH",
+    "code": "227",
+    "name": "MATH 227 Linear Algebra for Data Science",
+    "description": "Linear algebra is the main mathematical subject underlying the basic techniques of data science. Provides a practical computer-based introduction to linear algebra, emphasizing its uses in analyzing data, such as linear regression, principal component analysis, and network analysis. Students will also explore some of the strengths and limitations of linear methods. Students will learn how to implement linear algebra methods on a computer, making it possible to apply these techniques to large data sets. Credit is not given for both Math 227 and any of Math 125, Math 225, Math 257, Math 415, or ASRM 406. Prerequisite: Assumes an introductory knowledge of Python, such as students acquire in STAT 107."
+  },
+  {
+    "course": "MATH",
+    "code": "231",
+    "name": "MATH 231 Calculus II",
+    "description": "[IAI Code: M1900-2 and MTH902] Second course in calculus and analytic geometry: techniques of integration, conic sections, polar coordinates, and infinite series. Prerequisite: MATH 220 or MATH 221."
+  },
+  {
+    "course": "MATH",
+    "code": "234",
+    "name": "MATH 234 Calculus for Business I",
+    "description": "[IAI Code: M1900-B] Introduction to the concept of functions and the basic ideas of the calculus. Credit is not given toward graduation for: Credit is not given for both MATH 234 and either MATH 220 or MATH 221. Prerequisite: An adequate ALEKS placement score as described at http://math.illinois.edu/ALEKS/, demonstrating knowledge of the topics of MATH 112."
+  },
+  {
+    "course": "MATH",
+    "code": "241",
+    "name": "MATH 241 Calculus III",
+    "description": "[IAI Code: M1900-3 and MTH903] Third course in calculus and analytic geometry including vector analysis: Euclidean space, partial differentiation, multiple integrals, line integrals and surface integrals, the integral theorems of vector calculus. Credit is not given toward graduation for: Credit is not given for both MATH 241 and MATH 292. Prerequisite: MATH 231."
+  },
+  {
+    "course": "MATH",
+    "code": "257",
+    "name": "MATH 257 Linear Algebra with Computational Applications",
+    "description": "Introductory course incorporating linear algebra concepts with computational tools, with real world applications to science, engineering and data science. Topics include linear equations, matrix operations, vector spaces, linear transformations, eigenvalues, eigenvectors, inner products and norms, orthogonality, linear regression, equilibrium, linear dynamical systems and the singular value decomposition. Credit is not given for both MATH 257 and any of MATH 125, MATH 225, MATH 227, MATH 415 or ASRM 406. Prerequisite: MATH 220 or MATH 221; CS 101 or equivalent programming experience."
+  },
+  {
+    "course": "MATH",
+    "code": "285",
+    "name": "MATH 285 Intro Differential Equations",
+    "description": "Techniques and applications of ordinary differential equations, including Fourier series and boundary value problems, and an introduction to partial differential equations. Intended for engineering majors and others who require a working knowledge of differential equations. Credit is not given for both MATH 285 and any of MATH 284, MATH 286, MATH 441. Prerequisite: MATH 241."
+  },
+  {
+    "course": "MATH",
+    "code": "314",
+    "name": "MATH 314 Introduction to Higher Mathematics",
+    "description": "Skills and techniques necessary to identify valid mathematical proofs and to produce valid mathematical proofs. Students will also be exposed to beginning ideas in several advanced mathematical topics, including modular arithmetic, group theory, combinatorial reasoning, solving equations, epsilon-delta arguments, and limits. Prerequisite: MATH 241."
+  },
+  {
+    "course": "MATH",
+    "code": "357",
+    "name": "MATH 357 Numerical Methods I",
+    "description": "Same as CS 357. See CS 357."
+  },
+  {
+    "course": "MATH",
+    "code": "362",
+    "name": "MATH 362 Probability with Engrg Applic",
+    "description": "Same as ECE 313. See ECE 313."
+  },
+  {
+    "course": "MATH",
+    "code": "390",
+    "name": "MATH 390 Individual Study",
+    "description": "Guided individual study of advanced topics not covered in other courses. May be repeated to a maximum of 8 hours. Approved for both letter and S/U grading. Prerequisite: Consent of instructor."
+  },
+  {
+    "course": "MATH",
+    "code": "399",
+    "name": "MATH 399 Math/Actuarial Internship",
+    "description": "Full-time or part-time practice of math or actuarial science in an off-campus government, industrial, or research laboratory environment. Summary report required. Approved for S/U grading only. May be repeated in separate terms. Prerequisite: After obtaining an internship, Mathematics majors must request entry from the Mathematics Director of Undergraduate Studies; Actuarial Science majors must request entry from the Director of the Actuarial Science Program."
+  },
+  {
+    "course": "MATH",
+    "code": "402",
+    "name": "MATH 402 Non Euclidean Geometry",
+    "description": "Historical development of geometry; includes tacit assumptions made by Euclid; the discovery of non-Euclidean geometries; geometry as a mathematical structure; and an axiomatic development of plane geometry. 3 or 4 undergraduate hours. 3 or 4 graduate hours. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. Prerequisite: MATH 241; MATH 314 or MATH 347 or MATH 348, or equivalent; or consent of instructor."
+  },
+  {
+    "course": "MATH",
+    "code": "403",
+    "name": "MATH 403 Euclidean Geometry",
+    "description": "Selected topics from geometry, including the nine-point circle, theorems of Cera and Menelaus, regular figures, isometries in the plane, ordered and affine geometries, and the inversive plane. 3 or 4 undergraduate hours. 3 or 4 graduate hours. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. Prerequisite: MATH 241; MATH 314 or MATH 347, or equivalent; or consent of instructor."
+  },
+  {
+    "course": "MATH",
+    "code": "412",
+    "name": "MATH 412 Graph Theory",
+    "description": "Examines basic concepts and applications of graph theory, where graph refers to a set of vertices and edges that join some pairs of vertices; topics include subgraphs, connectivity, trees, cycles, vertex and edge coloring, planar graphs and their colorings. Draws applications from computer science, operations research, chemistry, the social sciences, and other branches of mathematics, but emphasis is placed on theoretical aspects of graphs. 3 or 4 undergraduate hours. 3 or 4 graduate hours. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. Prerequisite: MATH 314 or MATH 347 or equivalent experience or CS 374."
+  },
+  {
+    "course": "MATH",
+    "code": "413",
+    "name": "MATH 413 Intro to Combinatorics",
+    "description": "Permutations and combinations, generating functions, recurrence relations, inclusion and exclusion, Polya's theory of counting, and block designs. Same as CS 413. 3 undergraduate hours. 3 or 4 graduate hours. 4 hours of credit requires approval of the instructor and completion of additional work of substance. Prerequisite: MATH 314 or MATH 347 or equivalent experience."
+  },
+  {
+    "course": "MATH",
+    "code": "414",
+    "name": "MATH 414 Mathematical Logic",
+    "description": "Introduction to the formalization of mathematics and the study of axiomatic systems; expressive power of logical formulas; detailed treatment of propositional logical and predicate logic; compactness theorem and Gödel completeness theorem, with applications to specific mathematical theories; algorithmic aspects of logical formulas. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. 3 undergraduate hours. 3 or 4 graduate hours. Prerequisite: MATH 314."
+  },
+  {
+    "course": "MATH",
+    "code": "415",
+    "name": "MATH 415 Applied Linear Algebra",
+    "description": "Introductory course emphasizing techniques of linear algebra with applications to engineering; topics include matrix operations, determinants, linear equations, vector spaces, linear transformations, eigenvalues, and eigenvectors, inner products and norms, orthogonality, equilibrium, and linear dynamical systems. 3 or 4 undergraduate hours. 3 or 4 graduate hours. Credit is not given for both MATH 415 and any of MATH 125, MATH 225, ASRM 406, or MATH 416. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. Prerequisite: MATH 241 or consent of instructor."
+  },
+  {
+    "course": "MATH",
+    "code": "416",
+    "name": "MATH 416 Abstract Linear Algebra",
+    "description": "Rigorous proof-oriented course in linear algebra. Topics include determinants, vector spaces over fields, linear transformations, inner product spaces, eigenvectors and eigenvalues, Hermitian matrices, Jordan Normal Form. 3 or 4 undergraduate hours. 3 or 4 graduate hours. Credit is not given for both MATH 416 and either ASRM 406 or MATH 415. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. Prerequisite: MATH 241; MATH 314 or MATH 347; or consent of instructor."
+  },
+  {
+    "course": "MATH",
+    "code": "417",
+    "name": "MATH 417 Intro to Abstract Algebra",
+    "description": "Fundamental theorem of arithmetic, congruences. Permutations. Groups and subgroups, homomorphisms. Group actions with applications. Polynomials. Rings, subrings, and ideals. Integral domains and fields. Roots of polynomials. Maximal ideals, construction of fields. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. 3 undergraduate hours. 3 or 4 graduate hours. Prerequisite: MATH 314 or MATH 347 or CS 374."
+  },
+  {
+    "course": "MATH",
+    "code": "418",
+    "name": "MATH 418 Intro to Abstract Algebra II",
+    "description": "Rings of quotients of an integral domain. Euclidean domains, principal ideal domains. Unique factorization in polynomial rings. Fields extensions, ruler and compass constructions. Finite fields with applications. Modules. Structure theorem for finitely generated modules over principal ideal domains. Application to finitely generated abelian groups and canonical forms of matrices. Introduction to error-correcting codes. 3 or 4 undergraduate hours. 3 or 4 graduate hours. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. Prerequisite: MATH 417 or consent of instructor."
+  },
+  {
+    "course": "MATH",
+    "code": "424",
+    "name": "MATH 424 Honors Real Analysis",
+    "description": "A rigorous treatment of basic real analysis via metric spaces recommended for those who intend to pursue programs heavily dependent upon graduate level Mathematics. Metric space topics include continuity, compactness, completeness, connectedness and uniform convergence. Analysis topics include the theory of differentiation, Riemann-Darboux integration, sequences and series of functions, and interchange of limiting operations. As part of the honors sequence, this course will be rigorous and abstract. 3 undergraduate hours. No graduate credit. Credit is not given for both Math 424 and either Math 444 or Math 447. Approved for honors grading. Prerequisite: An honors section of MATH 347 or an honors section of MATH 416, and consent of the department."
+  },
+  {
+    "course": "MATH",
+    "code": "425",
+    "name": "MATH 425 Honors Advanced Analysis",
+    "description": "A theoretical treatment of differential and integral calculus in higher dimensions. Topics include inverse and implicit function theorems, submanifolds, the theorems of Green, Gauss and Stokes, differential forms, and applications. As part of the honors sequence, this course will be rigorous and abstract. 3 undergraduate hours. No graduate credit. Approved for honors grading. Prerequisite: MATH 424 and either MATH 415 or MATH 416, and consent of the department."
+  },
+  {
+    "course": "MATH",
+    "code": "432",
+    "name": "MATH 432 Set Theory and Topology",
+    "description": "Informal set theory, cardinal and ordinal numbers, and the axiom of choice; topology of metric spaces and introduction to general topological spaces. 3 or 4 undergraduate hours. 3 or 4 graduate hours. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. Prerequisite: MATH 314 or MATH 347 or consent of instructor."
+  },
+  {
+    "course": "MATH",
+    "code": "441",
+    "name": "MATH 441 Differential Equations",
+    "description": "Basic course in ordinary differential equations; topics include existence and uniqueness of solutions and the general theory of linear differential equations; treatment is more rigorous than that given in MATH 285. 3 or 4 undergraduate hours. 3 or 4 graduate hours. Credit is not given for both MATH 441 and any of MATH 284, MATH 285, MATH 286. 4 hours of credit requires approval of the instructor and completion of additional work of substance. Prerequisite: MATH 241; MATH 314 or MATH 347 is recommended."
+  },
+  {
+    "course": "MATH",
+    "code": "442",
+    "name": "MATH 442 Intro Partial Diff Equations",
+    "description": "Introduces partial differential equations, emphasizing the wave, diffusion and potential (Laplace) equations. Focuses on understanding the physical meaning and mathematical properties of solutions of partial differential equations. Includes fundamental solutions and transform methods for problems on the line, as well as separation of variables using orthogonal series for problems in regions with boundary. Covers convergence of Fourier series in detail. 3 or 4 undergraduate hours. 3 or 4 graduate hours. 4 hours of credit requires approval of the instructor and completion of additional work of substance. Prerequisite: One of MATH 284, MATH 285, MATH 286, MATH 441."
+  },
+  {
+    "course": "MATH",
+    "code": "444",
+    "name": "MATH 444 Elementary Real Analysis",
+    "description": "Careful treatment of the theoretical aspects of the calculus of functions of a real variable intended for those who do not plan to take graduate courses in Mathematics. Topics include the real number system, limits, continuity, derivatives, and the Riemann integral. 3 or 4 undergraduate hours. 3 or 4 graduate hours. Credit is not given for both MATH 444 and either Math 424 or MATH 447. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. Prerequisite: MATH 241; MATH 314 or MATH 347, or equivalent."
+  },
+  {
+    "course": "MATH",
+    "code": "446",
+    "name": "MATH 446 Applied Complex Variables",
+    "description": "For students who desire a working knowledge of complex variables; covers the standard topics and gives an introduction to integration by residues, the argument principle, conformal maps, and potential fields. Students desiring a systematic development of the foundations of the subject should take MATH 448. 3 or 4 undergraduate hours. 3 or 4 graduate hours. Credit is not given for both MATH 446 and MATH 448. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. Prerequisite: MATH 241."
+  },
+  {
+    "course": "MATH",
+    "code": "447",
+    "name": "MATH 447 Real Variables",
+    "description": "Careful development of elementary real analysis for those who intend to take graduate courses in Mathematics. Topics include completeness property of the real number system; basic topological properties of n-dimensional space; convergence of numerical sequences and series of functions; properties of continuous functions; and basic theorems concerning differentiation and Riemann integration. 3 undergraduate hours. 3 or 4 graduate hours. Credit is not given for both MATH 447 and either Math 424 or MATH 444. 4 hours of credit requires approval of the instructor and completion of additional work of substance. Prerequisite: MATH 241 or equivalent; junior standing; MATH 314 or MATH 347, or equivalent experience; or consent of instructor."
+  },
+  {
+    "course": "MATH",
+    "code": "448",
+    "name": "MATH 448 Complex Variables",
+    "description": "For students who desire a rigorous introduction to the theory of functions of a complex variable; topics include Cauchy's theorem, the residue theorem, the maximum modulus theorem, Laurent series, the fundamental theorem of algebra, and the argument principle. 3 or 4 undergraduate hours. 3 or 4 graduate hours. Credit is not given for both MATH 448 and MATH 446. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. Prerequisite: MATH 447."
+  },
+  {
+    "course": "MATH",
+    "code": "450",
+    "name": "MATH 450 Numerical Analysis",
+    "description": "Same as CS 450, CSE 401 and ECE 491. See CS 450."
+  },
+  {
+    "course": "MATH",
+    "code": "453",
+    "name": "MATH 453 Number Theory",
+    "description": "Basic introduction to the theory of numbers. Core topics include divisibility, primes and factorization, congruences, arithmetic functions, quadratic residues and quadratic reciprocity, primitive roots and orders. Additional topics covered at the discretion of the instructor include sums of squares, Diophantine equations, continued fractions, Farey fractions, recurrences, and applications to primality testing and cryptopgraphy. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. 3 undergraduate hours. 3 or 4 graduate hours. Prerequisite: MATH 314 or MATH 347."
+  },
+  {
+    "course": "MATH",
+    "code": "461",
+    "name": "MATH 461 Probability Theory",
+    "description": "Introduction to mathematical probability; includes the calculus of probability, combinatorial analysis, random variables, expectation, distribution functions, moment-generating functions, and central limit theorem. 3 or 4 undergraduate hours. 3 or 4 graduate hours. Credit is not given for both MATH 461 and either STAT 408 or ECE 313. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. Prerequisite: MATH 241 or equivalent."
+  },
+  {
+    "course": "MATH",
+    "code": "463",
+    "name": "MATH 463 Statistics and Probability I",
+    "description": "Same as STAT 400. See STAT 400."
+  },
+  {
+    "course": "MATH",
+    "code": "464",
+    "name": "MATH 464 Statistics and Probability II",
+    "description": "Same as STAT 410. See STAT 410."
+  },
+  {
+    "course": "MATH",
+    "code": "466",
+    "name": "MATH 466 Applied Random Processes",
+    "description": "Systematic discussion of discrete-time Markov chains, continuous-time Markov chains and discrete-time martingales. Topics include strong Markov properties, recurrence and transience, invariant distributions, convergence and ergodicity, time reversal, Q-matrices, holding time, forward and backward equations, martingales and potential theory, queuing networks, Markov decision processes, Markov Chain and Monte Carlo techniques. Unlike other campus stochastic processes courses, this course will emphasize the fundamental mathematical constructions underlying the theory of Markov chains, such as Laplace operators, martingales, and harmonic functions. 3 undergraduate hours. 3 or 4 graduate hours. Prerequisite: MATH 241, MATH 416, and MATH 461. Priority registration will be given to students in the Mathematics + Data Science major."
+  },
+  {
+    "course": "MATH",
+    "code": "473",
+    "name": "MATH 473 Algorithms",
+    "description": "Same as CS 473 and CSE 414. See CS 473."
+  },
+  {
+    "course": "MATH",
+    "code": "481",
+    "name": "MATH 481 Vector and Tensor Analysis",
+    "description": "Introductory course in modern differential geometry focusing on examples, broadly aimed at students in mathematics, the sciences, and engineering. Emphasis on rigorously presented concepts, tools and ideas rather than on proofs. The topics covered include differentiable manifolds, tangent spaces and orientability; vector and tensor fields; differential forms; integration on manifolds and Generalized Stokes Theorem; Riemannian metrics, Riemannian connections and geodesics. Applications to configuration and phase spaces, Maxwell equations and relativity theory will be discussed. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. 3 or 4 undergraduate hours. 3 or 4 graduate hours. Prerequisite: MATH 241 and one of MATH 257, MATH 415, or MATH 416."
+  },
+  {
+    "course": "MATH",
+    "code": "482",
+    "name": "MATH 482 Linear Programming",
+    "description": "Rigorous introduction to a wide range of topics in optimization, including a thorough treatment of basic ideas of linear programming, with additional topics drawn from numerical considerations, linear complementarity, integer programming and networks, polyhedral methods. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. 3 or 4 undergraduate hours. 3 or 4 graduate hours. Prerequisite: ASRM 406, MATH 257, MATH 415, or MATH 416."
+  },
+  {
+    "course": "MATH",
+    "code": "484",
+    "name": "MATH 484 Nonlinear Programming",
+    "description": "Iterative and analytical solutions of constrained and unconstrained problems of optimization; gradient and conjugate gradient solution methods; Newton's method, Lagrange multipliers, duality and the Kuhn-Tucker theorem; and quadratic, convex, and geometric programming. 4 hours of credit requires approval of the instructor and department with completion of additional work of substance. 3 or 4 undergraduate hours. 3 or 4 graduate hours. Prerequisite: MATH 241 and one of MATH 257, MATH 415, or MATH 416."
+  },
+  {
+    "course": "MATH",
+    "code": "489",
+    "name": "MATH 489 Dynamics & Differential Eqns",
+    "description": "Studies mathematical theory of dynamical systems, emphasizing both discrete-time dynamics and nonlinear systems of differential equations. Topics include: chaos, fractals, attractors, bifurcations, with application to areas such as population biology, fluid dynamics and classical physics. Basic knowledge of matrix theory will be assumed. 3 or 4 undergraduate hours. 3 or 4 graduate hours. 4 hours of credit requires approval of the instructor and completion of additional work of substance. Prerequisite: One of MATH 284, MATH 285, MATH 286, MATH 441."
+  },
+  {
+    "course": "MATH",
+    "code": "492",
+    "name": "MATH 492 Undergraduate Research in Math",
+    "description": "Work closely with department faculty on a well-defined research project. Topics and nature of assistance vary. Capstone paper or computational project required. 1 to 3 undergraduate hours. No graduate credit. Approved for Letter and S/U grading. May be repeated in separate terms up to 8 hours. Prerequisite: Evidence of adequate preparation for such study; consent of faculty member supervising the work; and approval of the department head."
+  },
+  {
+    "course": "MATH",
+    "code": "495",
+    "name": "MATH 495 Models in Mathematical Biology",
+    "description": "Research-motivated subject material from Mathematical Biology with emphasis on modeling. 3 undergraduate hours. 4 graduate hours. Prerequisite: Math 220 or equivalent."
+  },
+  {
+    "course": "MATH",
+    "code": "500",
+    "name": "MATH 500 Abstract Algebra I",
+    "description": "Isomorphism theorems for groups. Group actions. Composition series. Jordan-Holder theorem. Solvable and nilpotent groups. Field extensions. Algebraic and transcendental extensions. Algebraic closures. Fundamental theorem of Galois theory, and applications. Modules over commutative rings. Structure of finitely generated modules over a principal ideal domain. Applications to finite Abelian groups and matrix canonical forms. Prerequisite: MATH 417 and MATH 418."
+  },
+  {
+    "course": "MATH",
+    "code": "511",
+    "name": "MATH 511 Intro to Algebraic Geometry",
+    "description": "An introduction to the study of algebraic sets defined by polynomial equations; affine and projective space and their subvarieties; rational and regular functions and mappings; divisors, linear systems, and projective embeddings; birational geometry, blowing up; Grassmannians and other special varieties. Prerequisite: MATH 500."
+  },
+  {
+    "course": "MATH",
+    "code": "519",
+    "name": "MATH 519 Differentiable Manifolds II",
+    "description": "Vector bundles, principal bundles, connections, parallel transport, curvature, Chern-Weyl theory, Hodge-DeRham theory. Other topics may include Riemannian geometry, symplectic geometry, spin geometry, and harmonic maps. Prerequisite: MATH 518 or consent of instructor."
+  },
+  {
+    "course": "MATH",
+    "code": "522",
+    "name": "MATH 522 Lie Groups and Lie Algebras I",
+    "description": "A general introduction to Lie groups and algebras and their representation theory. Theory of finite group representations, Lie groups as matrix groups, and as differentiable manifolds, Lie algebras as tangent spaces and as abstract objects, and their representations. Examples of the classical groups. May be repeated up to 8 hours. Prerequisite: Undergraduate linear algebra, abstract algebra, point set topology, differentiation on manifolds."
+  },
+  {
+    "course": "MATH",
+    "code": "525",
+    "name": "MATH 525 Algebraic Topology I",
+    "description": "Introduction to the study of topological spaces by means of algebraic invariants. Topics include the fundamental group, covering spaces and their classification, simplicial and singular homology, applications such as the Brouwer fixed point theorem and the Jordan curve theorem. Prerequisite: MATH 417 and MATH 448 or consent of instructor."
+  },
+  {
+    "course": "MATH",
+    "code": "527",
+    "name": "MATH 527 Homotopy Theory",
+    "description": "Homotopy groups, fibrations and cofibrations, Hurewicz theorem, obstruction theory, Whitehead theorem and additional topics perhaps drawn from Postnikov towers, Freudenthal suspension theorem, Blakers-Massey theorem, spectra. Prerequisite: MATH 526. MATH 501 is recommended but not required."
+  },
+  {
+    "course": "MATH",
+    "code": "531",
+    "name": "MATH 531 Analytic Theory of Numbers I",
+    "description": "Problems in number theory treated by methods of analysis; arithmetic functions, Dirichlet series, Riemann zeta function, L-functions, Dirichlet's theorem on primes in progressions, the prime number theorem. Prerequisite: MATH 448 and either MATH 417 or MATH 453."
+  },
+  {
+    "course": "MATH",
+    "code": "540",
+    "name": "MATH 540 Real Analysis",
+    "description": "Lebesgue measure on the real line; integration and differentiation of real valued functions of a real variable; and additional topics at discretion of instructor. Prerequisite: MATH 447 or equivalent."
+  },
+  {
+    "course": "MATH",
+    "code": "541",
+    "name": "MATH 541 Functional Analysis",
+    "description": "Fundamental results in functional analysis; spectral theory of compact operators; further topics chosen by the instructor. Prerequisite: MATH 540."
+  },
+  {
+    "course": "MATH",
+    "code": "545",
+    "name": "MATH 545 Harmonic Analysis",
+    "description": "Harmonic analysis on the circle, the line, and the integers, i.e., Fourier series and transforms; locally compact Abelian groups; convergence and summability; conjugate functions; Hardy spaces; uniqueness; Tauberian theorems; almost-periodic functions; commutative Banach algebras. Prerequisite: MATH 448 and MATH 541; knowledge of Banach spaces."
+  },
+  {
+    "course": "MATH",
+    "code": "550",
+    "name": "MATH 550 Dynamical Systems I",
+    "description": "An introduction to the study of dynamical systems. Considers continuous and discrete dynamical systems at a sophisticated level: differential equations, flows and maps on Euclidean space and other manifolds. Emphasis will be placed on the fundamental theoretical concepts and the interaction between the geometry and topology of manifolds and global flows. Discrete dynamics includes Bernoulli shifts, elementary Anosov diffeomorphisms and surfaces of sections of flows. Bifurcation phenomena in both continuous and discrete dynamics will be studied. Prerequisite: MATH 489 or consent of instructor."
+  },
+  {
+    "course": "MATH",
+    "code": "552",
+    "name": "MATH 552 Numerical Methods for PDEs",
+    "description": "Same as CS 555 and CSE 510. See CS 555."
+  },
+  {
+    "course": "MATH",
+    "code": "553",
+    "name": "MATH 553 Partial Differential Equations",
+    "description": "Basic introduction to the study of partial differential equations; topics include: the Cauchy problem, power-series methods, characteristics, classification, canonical forms, well-posed problems, Riemann's method for hyperbolic equations, the Goursat problem, the wave equation, Sturm-Liouville problems and separation of variables, Fourier series, the heat equation, integral transforms, Laplace's equation, harmonic functions, potential theory, the Dirichlet and Neumann problems, and Green's functions. Prerequisite: Consent of instructor."
+  },
+  {
+    "course": "MATH",
+    "code": "561",
+    "name": "MATH 561 Theory of Probability I",
+    "description": "Mathematical foundations of probability and stochastic processes; probability measures, random variables, distribution functions, convergence theory, the Central Limit Theorem, conditional expectation, and martingale theory. Same as STAT 551. Prerequisite: MATH 540 or consent of instructor."
+  },
+  {
+    "course": "MATH",
+    "code": "581",
+    "name": "MATH 581 Extremal Graph Theory",
+    "description": "Extremal problems and parameters for graphs. Distance and connectivity, matching and factors, vertex and edge colorings, perfect and imperfect graphs, intersection classes and intersection parameters, Turan's theorem, graph Ramsey theory, graph decomposition and other extremal problems. Same as CS 572. Prerequisite: MATH 580 or consent of instructor."
+  },
+  {
+    "course": "MATH",
+    "code": "593",
+    "name": "MATH 593 Mathematical Internship",
+    "description": "Full-time or part-time practice of graduate-level mathematics in an off-campus government, industrial, or research laboratory environment. Summary report required. Approved for S/U grading only. May be repeated in separate terms."
+  },
+  {
+    "course": "MATH",
+    "code": "595",
+    "name": "MATH 595 Advanced Topics in Mathematics",
+    "description": "See Class Schedule for current topics. May be repeated in the same or separate semesters. Prerequisite: Consent of instructor."
+  },
+  {
+    "course": "MATH",
+    "code": "597",
+    "name": "MATH 597 Reading Course",
+    "description": "Independent study in Mathematics. Approved for Letter and S/U grading. May be repeated in the same or separate terms, with a maximum of 8 hours per semester. Prerequisite: Consent of instructor."
+  },
+  {
+      "course": "PHYS",
+      "code": "100",
+      "name": "PHYS 100 Thinking About Physics credit: 2 Hours.",
+      "description": "Conceptual and problem solving skills in preparation for PHYS 211 : --analysis and mathematical descriptions of physical situations --understanding the meaning of the solutions Prerequisite: Credit or concurrent registration in MATH 220 or MATH 221 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/100"
+    },
+    {
+      "course": "PHYS",
+      "code": "101",
+      "name": "PHYS 101 College Physics: Mech & Heat credit: 5 Hours.",
+      "description": "[IAI Code: P1900L] Newton's Laws, work and energy, rotational motion, fluids, thermodynamics, and waves. A noncalculus-based approach for majors in the life sciences, preprofessional health programs, agriculture, and veterinary medicine. Credit is not given toward graduation for: Credit is not given for both PHYS 101 and either PHYS 211 or PHYS 213 . Prerequisite: Trigonometry. This course satisfies the General Education Criteria for: Nat Sci & Tech - Phys Sciences Quantitative Reasoning II",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/101"
+    },
+    {
+      "course": "PHYS",
+      "code": "102",
+      "name": "PHYS 102 College Physics: E&M & Modern credit: 5 Hours.",
+      "description": "Electric forces and fields, electric potential, electric circuits, magnetic forces and fields, geometrical optics, relativity, and modern physics. A noncalculus-based approach for majors in the life sciences, preprofessional health programs, agriculture, and veterinary medicine. Credit is not given for both PHYS 102 and either PHYS 212 or PHYS 214 . Prerequisite: PHYS 101 . This course satisfies the General Education Criteria for: Nat Sci & Tech - Phys Sciences Quantitative Reasoning II",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/102"
+    },
+    {
+      "course": "PHYS",
+      "code": "110",
+      "name": "PHYS 110 Physics Careers credit: 0 Hours.",
+      "description": "Exploration of careers founded on physics undergraduate training. Introduction to the Physics Department, faculty, research and curricula. Outside speaker presentations. Approved for S/U grading only.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/110"
+    },
+    {
+      "course": "PHYS",
+      "code": "140",
+      "name": "PHYS 140 How Things Work credit: 3 Hours.",
+      "description": "Nonmathematical approach underscoring the generality and ubiquity of basic physical laws in understanding commonplace phenomena: musical instruments, photography, electric and electronic circuits, television, motors, engines, etc. Credit is not given to engineering majors.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/140"
+    },
+    {
+      "course": "PHYS",
+      "code": "150",
+      "name": "PHYS 150 Physics of Societal Issues credit: 3 Hours.",
+      "description": "[IAI Code: P1901] Physics topics and applications relevant in the modern world: energy, quantum mechanics, electricity and magnetism, nuclear physics, waves, light, and outer space. Application to satellites, alternative energy, medical imaging, radiation, nuclear weapons, climate change, and electronics. Emphasis on analytical thinking and the applicability to modern societal issues.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/150"
+    },
+    {
+      "course": "PHYS",
+      "code": "199",
+      "name": "PHYS 199 Undergraduate Open Seminar credit: 0 to 5 Hours.",
+      "description": "Approved for letter and S/U grading. May be repeated.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/199"
+    },
+    {
+      "course": "PHYS",
+      "code": "211",
+      "name": "PHYS 211 University Physics: Mechanics credit: 4 Hours.",
+      "description": "[IAI Code: P2900L and PHY911] Newton's Laws, work and energy, static properties and fluids, oscillations, transverse waves, systems of particles, and rotations. A calculus-based approach for majors in engineering, mathematics, physics and chemistry. Credit is not given toward graduation for: Credit is not given for both PHYS 211 and PHYS 101 . Prerequisite: Credit or concurrent registration in MATH 231 . This course satisfies the General Education Criteria for: Nat Sci & Tech - Phys Sciences Quantitative Reasoning II",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/211"
+    },
+    {
+      "course": "PHYS",
+      "code": "212",
+      "name": "PHYS 212 University Physics: Elec & Mag credit: 4 Hours.",
+      "description": "[IAI Code: PHY912] Coulomb's Law, electric fields, Gauss' Law, electric potential, capacitance, circuits, magnetic forces and fields, Ampere's law, induction, electromagnetic waves, polarization, and geometrical optics. A calculus-based approach for majors in engineering, mathematics, physics, and chemistry. Credit is not given toward graduation for: Credit is not given for both PHYS 212 and PHYS 102 . Prerequisite: PHYS 211 ; credit or concurrent registration in MATH 241 . This course satisfies the General Education Criteria for: Nat Sci & Tech - Phys Sciences Quantitative Reasoning II",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/212"
+    },
+    {
+      "course": "PHYS",
+      "code": "213",
+      "name": "PHYS 213 Univ Physics: Thermal Physics credit: 2 Hours.",
+      "description": "First and second laws of thermodynamics including kinetic theory of gases, heat capacity, heat engines, introduction to entropy and statistical mechanics, and introduction to application of free energy and Boltzmann factor. A calculus-based approach for majors in engineering, mathematics, physics and chemistry. Credit is not given for both PHYS 213 and PHYS 101 . Prerequisite: PHYS 211 ; credit or concurrent registration in MATH 241 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/213"
+    },
+    {
+      "course": "PHYS",
+      "code": "214",
+      "name": "PHYS 214 Univ Physics: Quantum Physics credit: 2 Hours.",
+      "description": "Interference and diffraction, photons and matter waves, the Bohr atom, uncertainty principle, and wave mechanics. A calculus-based course for majors in engineering, mathematics, physics, and chemistry. Credit is not given for both PHYS 214 and PHYS 102 . Prerequisite: PHYS 212 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/214"
+    },
+    {
+      "course": "PHYS",
+      "code": "221",
+      "name": "PHYS 221 Enrichment Mechanics credit: 1 Hour.",
+      "description": "Supplement to PHYS 211 with a collaborative group learning approach to improving conceptual understanding and problem solving in introductory calculus-based mechanics. Prerequisite: PHYS 100 ; concurrent registration in PHYS 211 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/221"
+    },
+    {
+      "course": "PHYS",
+      "code": "222",
+      "name": "PHYS 222 Enrichment E & M credit: 1 Hour.",
+      "description": "Supplement to PHYS 212 with a collaborative group learning approach to improving conceptual understanding and problem solving in introductory calculus-based electricity & magnetism. Prerequisite: PHYS 100 ; concurrent registration in PHYS 212 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/222"
+    },
+    {
+      "course": "PHYS",
+      "code": "225",
+      "name": "PHYS 225 Relativity & Math Applications credit: 2 Hours.",
+      "description": "Theory of Special Relativity, with applications to kinematics and dynamics. Key mathematical methods as they apply to aspects of electromagnetic theory and classical mechanics, including vector analysis, series expansions, matrices, Fourier analysis, partial differentiation, three-dimensional calculus, and simple differential equations. Prerequisite: Credit or concurrent registration in PHYS 212 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/225"
+    },
+    {
+      "course": "PHYS",
+      "code": "246",
+      "name": "PHYS 246 An Introduction to Modern Computational Physics credit: 2 Hours.",
+      "description": "Project-based course that explores computational algorithms to solve a selection of physics problems. Algorithmic methods include Monte Carlo, numerical integration, machine learning, and simulation of dynamical systems. Topics will be selected from application areas that include chaos, orbital motion, particle physics, quantum computation, climate and fluid dynamics. No prior programming experience is required. Approved for both Letter and S/U grading. Prerequisite: Concurrent enrollment in PHYS 225 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/246"
+    },
+    {
+      "course": "PHYS",
+      "code": "280",
+      "name": "PHYS 280 Nuclear Weapons & Arms Control credit: 3 Hours.",
+      "description": "Nontechnical analysis of the physics of nuclear weapons, nuclear weapon effects, delivery systems, and defenses against nuclear attack; presentation of current issues; basis for making informed judgments about nuclear armaments and arms control. Same as GLBL 280 . This course satisfies the General Education Criteria for: Advanced Composition",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/280"
+    },
+    {
+      "course": "PHYS",
+      "code": "298",
+      "name": "PHYS 298 First-Year/Sophomore Special Topics in Physics credit: 0 to 4 Hours.",
+      "description": "Topical offerings of technical interest, skills, and knowledge in physics, and its practice, intended to augment the existing curriculum at the introductory level. Approved for Letter and S/U grading. May be repeated in separate terms up to 12 credit hours if topics vary. Prerequisite: See Class Schedule or departmental course information for topics and prerequisites. For students with first-year or sophomore standing.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/298"
+    },
+    {
+      "course": "PHYS",
+      "code": "325",
+      "name": "PHYS 325 Classical Mechanics I credit: 3 Hours.",
+      "description": "Kinematics and dynamics of classical systems, including a review of Newtonian kinematics and dynamics. Three dimensional motion, variable mass, and conservation laws; damped and periodically driven oscillations; gravitational potential of extended objects and motion in rotating frames of reference; Lagrangian and Hamiltonian mechanics. Prerequisite: PHYS 225 ; credit or concurrent registration in MATH 285 or MATH 286.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/325"
+    },
+    {
+      "course": "PHYS",
+      "code": "326",
+      "name": "PHYS 326 Classical Mechanics II credit: 3 Hours.",
+      "description": "Continuation of PHYS 325 . Central force motion, collisions and scattering, rotational motion, coupled oscillations, continuous media, and fluid dynamics. Prerequisite: PHYS 325 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/326"
+    },
+    {
+      "course": "PHYS",
+      "code": "329",
+      "name": "PHYS 329 Atmospheric Dynamics I credit: 3 Hours.",
+      "description": "Same as ATMS 302 . See ATMS 302 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/329"
+    },
+    {
+      "course": "PHYS",
+      "code": "330",
+      "name": "PHYS 330 Atmospheric Dynamics II credit: 3 Hours.",
+      "description": "Same as ATMS 312 . See ATMS 312 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/330"
+    },
+    {
+      "course": "PHYS",
+      "code": "360",
+      "name": "PHYS 360 Data Analysis for Physics credit: 3 Hours.",
+      "description": "A basic introduction to probability and data analysis from a physics perspective. The methods of extracting meaningful information from data using probability theory and statistical analyses will be presented. Additionally, students will gain familiarity with the concepts through programming exercises using Python notebooks. Topics to be covered include basics of statistics and probability theory, probability distributions, estimators, uncertainties, confidence intervals and hypothesis testing, Fourier, and Monte Carlo methods. Prerequisite: PHYS 211 , PHYS 212 , and PHYS 213 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/360"
+    },
+    {
+      "course": "PHYS",
+      "code": "370",
+      "name": "PHYS 370 Introduction to Quantum Information and Computing credit: 3 Hours.",
+      "description": "Introduction to quantum information and computing for sophomores, juniors and seniors from any major. Self-contained description of quantum states and qubits, operators, measurements, tensor products, density matrices, quantum gates and circuits, and quantum computing/simulation algorithms. One of the key points of departure from classical physics, quantum entanglement, is threaded throughout all these topics including a dedicated discussion of Bell's theorem. Students will apply these basic aspects of quantum mechanics to program online quantum computers (e.g., IBM cloud) to gain insight into canonical algorithms such as Deutsch-Jozsa, Shor, and/or Grover as well as standard protocols such as teleportation and entanglement swapping. Prerequisite: PHYS 214 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/370"
+    },
+    {
+      "course": "PHYS",
+      "code": "371",
+      "name": "PHYS 371 Project Design and Execution in a Physics Context credit: 3 Hours.",
+      "description": "Becoming the fearless toolsmith: you will address a real-world problem with your physicist’s insight and the tools of electrical and mechanical engineers. There will be IDEs and PCBs and 3-D printers, and the remarkable experience of working collaboratively alongside fellow students and course staff. Prerequisite: PHYS 212 ; CS 101 or CS 124 or PHYS 246 , or else extensive experience with programming a high-level computer language obtained elsewhere.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/371"
+    },
+    {
+      "course": "PHYS",
+      "code": "394",
+      "name": "PHYS 394 Pedagogy and Teaching Physics for Learning Assistants credit: 2 Hours.",
+      "description": "Designed to support Learning Assistants (LAs) who are working as instructional aids in lab or discussion sections of the introductory physics courses. Students will study pedagogical strategies for instructor-student interaction and philosophies guiding lab design and/or discussion problem creation. Prerequisite: Instructor Approval Required. Lab LAs must have successfully completed PHYS 101 , PHYS 102 , PHYS 211 , or PHYS 212 . Discussion LAs must have successfully completed PHYS 100 and PHYS 211 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/394"
+    },
+    {
+      "course": "PHYS",
+      "code": "395",
+      "name": "PHYS 395 Studies on the Pedagogy and Structure of the Physics Learning Assistant Program credit: 1 Hour.",
+      "description": "Designed for students who have been Learning Assistants (LAs) in the lab sections of the introductory physics courses or in discussion sections of PHYS 100 and who have successfully completed PHYS 394 . The goal of the course is to provide students the opportunity to pursue their interest in the Learning Assistant program by continuing working as assistants in the lab or discussions sections of the introductory physics courses and at the same time conduct a study on the program. At the end of the semester students present their work at the Expert LA symposium. May be repeated if topics vary, to a maximum of 2 credit hours. Prerequisite: PHYS 394 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/395"
+    },
+    {
+      "course": "PHYS",
+      "code": "398",
+      "name": "PHYS 398 Sophomore/Junior Special Topics in Physics credit: 1 to 4 Hours.",
+      "description": "Topical offerings of technical interest, skills, and knowledge in physics, and its practice, intended to augment the existing curriculum at the intermediate level. Approved for Letter and S/U grading. May be repeated in separate terms up to 12 hours if topics vary. Prerequisite: See Class Schedule or departmental course information for topics and prerequisites. For students with sophomore or junior standing.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/398"
+    },
+    {
+      "course": "PHYS",
+      "code": "401",
+      "name": "PHYS 401 Classical Physics Lab credit: 4 Hours.",
+      "description": "Experiments and techniques in classical mechanics and electromagnetism, emphasizing hands-on, skills-based learning. Dynamics of electrical and mechanical oscillators in both time and frequency domains. Measurements of electrostatic fields, transmission lines, EM waves, and radiation. Electromagnetic phenomena in dielectrics, conductors, and magnetic materials. Development of practical skills in experimental design, data acquisition, uncertainty quantification, numerical modeling, and scientific communication. 4 undergraduate hours. 4 graduate hours. Prerequisite: PHYS 325 . Credit or concurrent enrollment in PHYS 435 or ECE 329 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/401"
+    },
+    {
+      "course": "PHYS",
+      "code": "402",
+      "name": "PHYS 402 Light credit: 3 or 4 Hours.",
+      "description": "Wave kinematics; geometrical optics: basic concepts, ray-tracing and matrix formalism, Gaussian imaging by thick lenses, stops, apertures, and intensity relations; interference; interference spectroscopy and coherence; diffraction: Fresnel-Kirchhoff formulation, Fraunhofer case, Fresnel case, and holography; polarized light. 4 undergraduate hours. 3 or 4 graduate hours. (3 hours without lab). Prerequisite: PHYS 214 and PHYS 435 or ECE 329 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/402"
+    },
+    {
+      "course": "PHYS",
+      "code": "403",
+      "name": "PHYS 403 Modern Experimental Physics credit: 4 or 5 Hours.",
+      "description": "Techniques and experiments in the physics of atoms, atomic nuclei, molecules, the solid state, and other areas of modern physical research. 5 undergraduate hours. 4 graduate hours. Prerequisite: Credit or concurrent registration in PHYS 485 or PHYS 486 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/403"
+    },
+    {
+      "course": "PHYS",
+      "code": "404",
+      "name": "PHYS 404 Electronic Circuits credit: 4 or 5 Hours.",
+      "description": "Physics of semiconductor devices; theory and application of discrete and integrated devices in linear circuits; use of operational amplifiers and feedback; regulation, oscillators, and modulation; emphasizes practical experience. 5 undergraduate hours. 4 graduate hours. Prerequisite: PHYS 325 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/404"
+    },
+    {
+      "course": "PHYS",
+      "code": "407",
+      "name": "PHYS 407 Experimental Biological Physics credit: 4 Hours.",
+      "description": "For advanced undergraduate and graduate students in Physics interested in the connection between biology and physics (no prior biology experience needed). This course explores Nobel Prize-winning experiments in biological physics and quantitative biology. Students will learn important techniques, including: optical imaging beyond the diffraction limit; optical trapping of microorganisms and subcellular structures; optical detection using nitrogen vacancy centers; molecular biology and statistical analyses for testing evolutionary models; and computational prediction of protein folding. 4 undergraduate hours. 4 graduate hours. The course requires intermediate background in statistics and basic coding skills in Python or Matlab. Prerequisite: PHYS 213 , PHYS 214 , and PHYS 325 or equivalent; CS 101 or CS 124 or equivalent. This course is meant for undergraduate students of junior or senior standing, or graduate students in physics.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/407"
+    },
+    {
+      "course": "PHYS",
+      "code": "419",
+      "name": "PHYS 419 Space, Time, and Matter-ACP credit: 3 or 4 Hours.",
+      "description": "Identical to PHYS 420 except for the additional writing component including a final term paper. Same as PHIL 419 . 3 undergraduate hours. 4 graduate hours. Credit is not given for both PHYS 419 and PHYS 420 . Prerequisite: PHIL 101 ; PHYS 101 or PHYS 211 . This course satisfies the General Education Criteria for: Advanced Composition",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/419"
+    },
+    {
+      "course": "PHYS",
+      "code": "420",
+      "name": "PHYS 420 Space, Time, and Matter credit: 2 Hours.",
+      "description": "Philosophical examination of some fundamental concepts and theories of the physical world, such as time, matter, space, and geometry; interpretation of quantum theory. Same as PHIL 420 . 2 undergraduate hours. 2 graduate hours. Credit is not given for both PHYS 420 and PHYS 419 . Prerequisite: PHIL 101 ; PHYS 101 or PHYS 211 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/420"
+    },
+    {
+      "course": "PHYS",
+      "code": "427",
+      "name": "PHYS 427 Thermal & Statistical Physics credit: 4 Hours.",
+      "description": "Equilibrium thermodynamics, statistical mechanics, and kinetic theory of gases. A unified treatment is used in that the principles of heat and thermodynamics are discussed along with statistical postulates and the microscopic approach of introductory quantum mechanics. 4 undergraduate hours. 4 graduate hours. Credit is not given for both PHYS 427 and any of ME 404 , CHEM 444 , MSE 500 . Prerequisite: PHYS 213 ; PHYS 214 ; PHYS 435 or ECE 329 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/427"
+    },
+    {
+      "course": "PHYS",
+      "code": "435",
+      "name": "PHYS 435 Electromagnetic Fields I credit: 3 Hours.",
+      "description": "Static electric and magnetic fields, their interactions with electric charge and current, and their transformation properties; the effect of special relativity is incorporated. Macroscopic fields in material media are described. Register for the lecture and one of the discussion sections. 3 undergraduate hours. 3 graduate hours. Prerequisite: MATH 285 and PHYS 325 . Credit or concurrent enrollment in MATH 257 or MATH 416 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/435"
+    },
+    {
+      "course": "PHYS",
+      "code": "436",
+      "name": "PHYS 436 Electromagnetic Fields II credit: 3 Hours.",
+      "description": "Time-dependent fields. Electromagnetic induction, Maxwell's equations, electromagnetic wave propagation in various media and structures, and electromagnetic radiation from charge and current distributions. Relativistic covariance of Maxwell's equations. Course Information:3 undergraduate hours. 3 graduate hours. Prerequisite: PHYS 435 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/436"
+    },
+    {
+      "course": "PHYS",
+      "code": "446",
+      "name": "PHYS 446 Modern Computational Physics credit: 3 Hours.",
+      "description": "This is an immersive advanced computational physics course. The goals in this class are to program from scratch, simulate, and understand the physics within a series of multi-week projects spanning areas such as quantum computing, statistical mechanics, the renormalization group, machine learning, and topological insulators. The course approach (lectures, one-on-one interaction in class, etc.) is centered around giving you the information and skills you need to succeed in carrying out these projects. 3 undergraduate hours. No graduate credit. Prerequisite: PHYS 246 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/446"
+    },
+    {
+      "course": "PHYS",
+      "code": "450",
+      "name": "PHYS 450 Machine Learning for Physics credit: 3 Hours.",
+      "description": "An introduction to modern data science, artificial intelligence (AI) and machine learning (ML) from a physics perspective. Students will learn the basic concepts, tools, and methods of AI/ML applied to scientific challenges through hands-on projects utilizing open data. Students will study methods to incorporate physics knowledge into AI/ML models to improve their learning efficiency, performance, and interpretability. 3 undergraduate hours. 3 graduate hours. Prerequisite: PHYS 325 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/450"
+    },
+    {
+      "course": "PHYS",
+      "code": "460",
+      "name": "PHYS 460 Condensed Matter Physics credit: 4 Hours.",
+      "description": "Bonding and structure of crystals; energy bands in insulators, semiconductors, and metals; electrical conductivity; optical properties; lattice vibrations; elasticity; point defects; dislocations. 4 undergraduate hours. 4 graduate hours. Credit is not given for both PHYS 460 and MSE 304 . Prerequisite: PHYS 435 ; PHYS 485 or PHYS 486 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/460"
+    },
+    {
+      "course": "PHYS",
+      "code": "466",
+      "name": "PHYS 466 Atomic Scale Simulations credit: 3 or 4 Hours.",
+      "description": "Same as CSE 485 and MSE 485 . See MSE 485 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/466"
+    },
+    {
+      "course": "PHYS",
+      "code": "470",
+      "name": "PHYS 470 Subatomic Physics credit: 4 Hours.",
+      "description": "The nature and properties of nuclei and elementary particles, symmetries, interactions, nuclear models, tools and techniques of experimental subatomic physics, and applications to power generation, astrophysics, chemistry, medicine, and biology. 4 undergraduate hours. 4 graduate hours. Prerequisite: PHYS 485 or PHYS 486 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/470"
+    },
+    {
+      "course": "PHYS",
+      "code": "475",
+      "name": "PHYS 475 Introduction to Biophysics credit: 3 or 4 Hours.",
+      "description": "Major concepts of physics inherent to biological systems. Basics of biology, including protein and DNA structure and their organization into cells with a focus on single molecule biophysics. Major experimental techniques including x-ray diffraction, optical and magnetic traps, and fluorescence microscopy, including new super-resolution techniques. Applications to cytoplasmic and nuclear molecular motors, bacterial motion, nerves, and vision. 3 undergraduate hours. 4 graduate hours. Prerequisite: PHYS 213 and PHYS 214 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/475"
+    },
+    {
+      "course": "PHYS",
+      "code": "485",
+      "name": "PHYS 485 Atomic Phys & Quantum Theory credit: 3 Hours.",
+      "description": "Basic concepts of quantum theory which underlie modern theories of the properties of materials; elements of atomic and nuclear theory; kinetic theory and statistical mechanics; quantum theory and simple applications; atomic spectra and atomic structure; molecular structure and chemical binding. 3 undergraduate hours. 3 graduate hours. Credit is not given for both PHYS 485 and CHEM 442 . Prerequisite: PHYS 325 . Credit or concurrent registration in PHYS 435 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/485"
+    },
+    {
+      "course": "PHYS",
+      "code": "486",
+      "name": "PHYS 486 Quantum Physics I credit: 4 Hours.",
+      "description": "Atomic phenomena integrated with an introduction to quantum theory; evidence for the atomic nature of matter and the properties of the Schrodinger equation, single particle solutions in one dimension, the hydrogen atom, perturbation theory, external fields, and atomic spectroscopy of outer electrons. 4 undergraduate hours. 4 graduate hours. Prerequisite: PHYS 214 and PHYS 435 or ECE 329 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/486"
+    },
+    {
+      "course": "PHYS",
+      "code": "487",
+      "name": "PHYS 487 Quantum Physics II credit: 4 Hours.",
+      "description": "Continuation of PHYS 486 . Identical particles, spectral hyperfine structure, magnetic properties of matter, atomic spectroscopy of inner electrons, high-energy photon effects, molecular binding and spectra, emission and absorption of light, and symmetry principles. 4 undergraduate hours. 4 graduate hours. Prerequisite: PHYS 486 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/487"
+    },
+    {
+      "course": "PHYS",
+      "code": "495",
+      "name": "PHYS 495 Where the Arts Meets Physics credit: 3 Hours.",
+      "description": "A project-based, cross-disciplinary course for students interested in exposure to the frontiers of physics and experiences in the arts. Students will explore physics topics through active participation in a broad range of artistic practices and expressions. Students will practice project design; independent study; team work; and dedicated assignments. Projects will be presented through an end-of-semester event. Event and topics are specific to each offering and may include physics-based museum exhibits, artistic work, and/or performance pieces. 3 undergraduate hours. 3 graduate hours. May be repeated up to 6 hours in separate semesters, if topics vary. Prerequisite: Instructor Approval Required.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/495"
+    },
+    {
+      "course": "PHYS",
+      "code": "496",
+      "name": "PHYS 496 Communicating in Physics—Writing Papers and Giving Talks credit: 3 Hours.",
+      "description": "Examination of current research topics through extensive reading, writing, and oral-presentation activities. 3 undergraduate hours. No graduate credit. This course satisfies the General Education Criteria for: Advanced Composition",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/496"
+    },
+    {
+      "course": "PHYS",
+      "code": "497",
+      "name": "PHYS 497 Individual Study credit: 1 to 4 Hours.",
+      "description": "Individual study at an advanced level in a subject not covered by course offerings. 1 to 4 undergraduate hours. 1 to 4 graduate hours. May be repeated. Prerequisite: Consent of instructor.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/497"
+    },
+    {
+      "course": "PHYS",
+      "code": "498",
+      "name": "PHYS 498 Special Topics in Physics credit: 1 to 4 Hours.",
+      "description": "Subject offerings of new and developing areas of knowledge in physics intended to augment the existing curriculum. See Class Schedule or departmental course information for topics and prerequisites. 1 to 4 undergraduate hours. 1 to 4 graduate hours. May be repeated in the same or separate terms if topics vary.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/498"
+    },
+    {
+      "course": "PHYS",
+      "code": "499",
+      "name": "PHYS 499 Senior Thesis credit: 3 Hours.",
+      "description": "Faculty-guided writing of a senior thesis involving independent research Oral presentations of research and outside journal articles, proposal writing and reviewing, poster presentation, preparation of graduate school applications, and discussion of physics frontiers with outside experts. 3 undergraduate hours. No graduate credit. Prerequisite: PHYS 496 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/499"
+    },
+    {
+      "course": "PHYS",
+      "code": "503",
+      "name": "PHYS 503 Instrumentation Physics Applications of Machine Learning credit: 4 Hours.",
+      "description": "Designed to give students a solid foundation in machine learning applications to physics, positioning itself at the intersection of machine learning and data-intensive science. This course will introduce students to the fundamentals of analysis and interpretation of scientific data, and applications of machine learning to problems common in laboratory science such as classification and regression. There will be two 75-minute classes each week, split into discussions of core principles and hands-on exercises involving coding and data. There will be a few projects throughout semester that will build on the course material and utilize open source software and open data in physics and related fields. The list of topics will evolve, according to the interests of the class and instructors. Material will be clustered into units of varying duration, as indicated below. The lists of suggested readings and references are advisory; a large amount of material of excellent quality is now available on the worldwide web, particularly on the sites of university courses addressing the topics of each unit. A distinguishing feature of this course is its sharp focus on endeavors in the data-rich physical sciences as the arenas in which modern machine learning techniques are taught. The course uses open scientific data, open source software from data science and physics-related fields, and publicly-available information as enabling elements. Research-inspired projects are an important part of the course and students will not only execute them but will play an active role in helping define and shape them. Example projects might include machine learning approaches to searches for new particles or interactions at high-energy colliders; methods of particle tracking and reconstruction; identification, classification and measurement of astrophysical phenomena; novel approaches to medical imaging and simulation using techniques from physics and machine learning; machine learning in quantum information science. Through these projects and the course material, students will learn how large datasets in physics are generated, curated, and analyzed, using machine learning as a tool to generate key insights in both experimental and theoretical science. Prerequisite: Familiarity with a high-level computing language such as C++, Python, or Java; mathematical competence typical of graduates (either as majors or minors) from undergraduate programs in Physics and Astronomy. Primarily for students in the Engineering: Instrumentation and Applied Physics, MEng program. Other students may enroll with permission of the M.Eng. program director.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/503"
+    },
+    {
+      "course": "PHYS",
+      "code": "504",
+      "name": "PHYS 504 Statistical Physics credit: 4 Hours.",
+      "description": "Single-particle distribution functions; classical and quantum mechanical systems, Boltzmann equation, virial theorem, and equations of state for gases; formal theory: ensembles, identical particles, thermodynamics of simple systems, and distribution functions; nonequilibrium problems; conservation laws and hydrodynamic equations, sound waves, and transport coefficients; plasmas, normal Fermi fluid, superfluids, and systems with internal degrees of freedom. Prerequisite: PHYS 427 and PHYS 486 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/504"
+    },
+    {
+      "course": "PHYS",
+      "code": "505",
+      "name": "PHYS 505 Classical Electromagnetism credit: 4 Hours.",
+      "description": "Review of Maxwell's equations; relativistic formulation of the electromagnetic field and the motion of charged particles; plane and guided waves; retarded potentials; radiation from simple antennas; radiation from accelerated charged particles; scattering and further topics. Prerequisite: PHYS 436 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/505"
+    },
+    {
+      "course": "PHYS",
+      "code": "508",
+      "name": "PHYS 508 Mathematical Physics I credit: 4 Hours.",
+      "description": "Core techniques of mathematical physics widely used in the physical sciences. Calculus of variations and its applications; partial differential equations of mathematical physics (including classification and boundary conditions); separation of variables, series solutions of ordinary differential equations and Sturm-Liouville eigenproblems; Legendre polynomials, spherical harmonics, Bessel functions and their applications; normal mode eigenproblems (including the wave and diffusion equations); inhomogeneous ordinary differential equations (including variation of parameters); inhomogeneous partial differential equations and Green functions; potential theory; integral equations (including Fredholm theory). Prerequisite: MATH 285 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/508"
+    },
+    {
+      "course": "PHYS",
+      "code": "509",
+      "name": "PHYS 509 Mathematical Physics II credit: 4 Hours.",
+      "description": "Continuation of PHYS 508 . Further core techniques of mathematical physics widely used in the physical sciences. Complex variables; group theory in classical and quantum systems; tensors in physics; differential forms and their applications in mechanics; electromagnetism. Prerequisite: PHYS 508 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/509"
+    },
+    {
+      "course": "PHYS",
+      "code": "510",
+      "name": "PHYS 510 Nonlinear Dynamics credit: 4 Hours.",
+      "description": "Broad introduction to nonlinear dynamics of physical systems with varying degrees of complexity; survey of a variety of concepts associated with bifurcation phenomena, mappings, nonlinear oscillations, chaotic behavior, strange attractors, and solitons. Topics of current interest. Prerequisite: PHYS 326 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/510"
+    },
+    {
+      "course": "PHYS",
+      "code": "513",
+      "name": "PHYS 513 Quantum Optics & Information credit: 4 Hours.",
+      "description": "Experimental and theoretical fundamentals of quantum information, using nonclassical features of quantum physics (wave-particle duality, superposition, and entanglement) to surpass the information-processing capabilities of classical systems. Underlying fundamental quantum phenomena, including tests of nonlocality, quantum erasers, the quantum Zeno effect, squeezed light, multi-particle interference, state transformations of the Bloch sphere, and decoherence; quantum cryptography and teleportation; quantum information theory; quantum computation algorithms and techniques for error correction; experimental \"qubit\" systems. Prerequisite: PHYS 486 is recommended.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/513"
+    },
+    {
+      "course": "PHYS",
+      "code": "514",
+      "name": "PHYS 514 Modern Atomic Physics credit: 4 Hours.",
+      "description": "Rigorous survey of modern atomic, molecular, and optical physics, including a functional approach to theory and an overview of experimental techniques. Atomic structure, including fine and hyperfine structure, multi-electron atoms, and relativistic effects; interaction of single atoms with dynamic and static electromagnetic fields, ultra-cold collisions between atoms; laser cooling, evaporative cooling, and magnetic trapping; Paul and Penning traps; quantum degenerate gases; atom interferometry. Prerequisite: PHYS 427 , PHYS 436 , and PHYS 487 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/514"
+    },
+    {
+      "course": "PHYS",
+      "code": "515",
+      "name": "PHYS 515 General Relativity I credit: 4 Hours.",
+      "description": "Systematic introduction to Einstein's theory, with emphasis on modern coordinate-free methods of computation. Review of special relativity, modern differential geometry, foundations of general relativity, laws of physics in the presence of a gravitational field, linearized theory, and experimental tests of gravitation theories. Same as ASTR 515 . Prerequisite: PHYS 436 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/515"
+    },
+    {
+      "course": "PHYS",
+      "code": "516",
+      "name": "PHYS 516 General Relativity II credit: 4 Hours.",
+      "description": "Continuation of PHYS 515 with emphasis on applications to astrophysics and cosmology. Relativistic stars, gravitational collapse, black holes, gravitational waves, numerical relativity, and cosmology. Same as ASTR 516 . Prerequisite: PHYS 515 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/516"
+    },
+    {
+      "course": "PHYS",
+      "code": "523",
+      "name": "PHYS 523 Instrumentation and Applied Physics Project credit: 4 Hours.",
+      "description": "Students will engage in the collaborative design and execution of a year-long Instrumentation and measurement-intensive technical project. Required activities will include a written project proposal of work to be undertaken, informal group-generated oral presentations on technical issues, periodic formal written progress reports, a final project oral presentation, and a final project paper. The set of projects might include investigations suggested by industry partners. 4 graduate hours. No professional credit. May be repeated in consecutive terms to a total of 8 hours. Prerequisite: Primarily for students in the Engineering: Instrumentation and Applied Physics, MEng program. Other students may enroll with permission of the M.Eng. program director.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/523"
+    },
+    {
+      "course": "PHYS",
+      "code": "524",
+      "name": "PHYS 524 Survey of Instrumentation and Laboratory Techniques credit: 2 Hours.",
+      "description": "The goal of the course is to familiarize students with some of the techniques available to them when defining and proposing a technical project in an unfamiliar domain. There will be two 50-minute classes each week, split into a discussion of basic principles and a simple hands-on laboratory exercise. The list of topics will evolve, according to the interests of the class and instructors. 2 graduate hours. No professional credit. Prerequisite: Concurrent registration in PHYS 523 required. Primarily for students in the Engineering: Instrumentation and Applied Physics, MEng program. Other students may enroll with permission of the MEng program director.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/524"
+    },
+    {
+      "course": "PHYS",
+      "code": "525",
+      "name": "PHYS 525 Survey of Fundamental Device Physics credit: 2 Hours.",
+      "description": "Introduces students to the underlying physical principles employed by various devices. As in Physics 524, we will introduce students to a broader spectrum of device principles than they will encounter in their Physics 523 projects. There will be two 50 minute classes each week, split into discussion and laboratory exercises. The list of topics—which is not intended to be exhaustive—will evolve, according to the interests of the class and instructors. Material will be clustered into units of varying duration, as indicated below. The lists of suggested readings and references are advisory; a large amount of material of excellent quality is now available on the worldwide web, particularly on the sites of university courses addressing the topics of each unit. There are no formal prerequisites other than prior completion of a rigorous undergraduate major (or minor) in physics, astronomy, or a related field. Prerequisite: Primarily for students in the Engineering: Instrumentation and Applied Physics, MEng program. Other students may enroll with permission of the M.Eng. program director.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/525"
+    },
+    {
+      "course": "PHYS",
+      "code": "535",
+      "name": "PHYS 535 Physics-inspired Statistical Data Analysis and Machine Learning credit: 4 Hours.",
+      "description": "Covers the theoretical foundation of machine learning using ideas from functional analysis, spectral graph theory, stochastic processes and other branches of physics. The emphasis is on modern physics-inspired mathematical, statistical and Monte Carlo methods for analyzing scientific data. Topics to be covered include review of linear algebra and Hilbert space, spectral graph theory, clustering methods, dimensional reduction techniques, Reproducing Kernel Hilbert Space, kernel embedding, Grassmannian manifolds, matrix and tensor decompositions, stochastic sampling methods, numerical optimization, cross entropy method, Markov Chain Monte Carlo, and Gaussian Process. Prerequisite: Strong background in linear algebra, analysis, statistical mechanics, classical mechanics, and quantum mechanics.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/535"
+    },
+    {
+      "course": "PHYS",
+      "code": "540",
+      "name": "PHYS 540 Astrophysics credit: 4 Hours.",
+      "description": "Fundamental aspect of astrophysics and cosmology and new developments in these fields. Basic physical concepts and principles, the key observational evidence, and illustrative calculations. Relativistic cosmological models, inflation, Big-Bang nucleosynthesis, and the cosmic microwave background; formation and evolution of galaxy clusters, galaxies, and stars; formation, structure, and evolution of white dwarfs, neutron stars, and black holes; rotation- and accretion-powered pulsars, X-ray and y-ray stars, and gravitational radiation. Same as ASTR 540 . Prerequisite: PHYS 435 ; PHYS 485 or PHYS 486 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/540"
+    },
+    {
+      "course": "PHYS",
+      "code": "541",
+      "name": "PHYS 541 Physics of Compact Objects credit: 4 Hours.",
+      "description": "Rigorous survey of the physical properties of black holes, white dwarfs, and neutron stars. Formation of compact objects. Equilibrium configurations, equations of state, stability criteria, and mass limits: the influence of rotation and magnetic fields. Pulsar phenomena. Black hole spacetimes. Hawking radiation. Mass flow in binary systems; spherical and disk accretion; high-temperature radiation processes; pulsar spin-up. Compact x-ray sources and x-ray bursts. Supermassive black holes in star clusters and dense galactic nuclei. Gravitational and neutrino radiation from supernova collapse and binary coalescence. Same as ASTR 541 . Prerequisite: PHYS 436 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/541"
+    },
+    {
+      "course": "PHYS",
+      "code": "542",
+      "name": "PHYS 542 Theoretical Stellar Physics credit: 4 Hours.",
+      "description": "Same as ASTR 504 . See ASTR 504 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/542"
+    },
+    {
+      "course": "PHYS",
+      "code": "550",
+      "name": "PHYS 550 Biomolecular Physics credit: 4 Hours.",
+      "description": "Physical concepts governing the structure and function of biological macromolecules; general properties, spatial structure, energy levels, dynamics and functions, and relation to other complex physical systems such as glasses; recent research in biomolecular physics; physical techniques and concepts from theoretical physics emphasized. Same as BIOP 550 and MCB 550 . Prerequisite: CHEM 104 ; PHYS 485 or PHYS 487 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/550"
+    },
+    {
+      "course": "PHYS",
+      "code": "552",
+      "name": "PHYS 552 Optical Spectroscopy credit: 4 Hours.",
+      "description": "Theoretical and experimental fundamentals of optical spectroscopy. Light-matter interaction (absorption of UV, visible, IR), emission spectroscopy (fluorescence, Raman and light scattering), theoretical backgrounds of molecular electronic and vibrational transitions, modern experimental techniques, and data analysis of the optical spectroscopy experiments. Laboratory exercises applying spectroscopy to a broad spectrum of disciplines, including biophysical examples. Prerequisite: PHYS 427 and PHYS 487 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/552"
+    },
+    {
+      "course": "PHYS",
+      "code": "554",
+      "name": "PHYS 554 Nonequilibrium Stat Mechanics credit: 4 Hours.",
+      "description": "Mathematical description of classical and quantum stochastic systems, thoroughly addressing the tools and the mode of thinking of non-equilibrium statistical mechanics. Equilibrium statistical mechanics (review); Einstein and Smoluchowski diffusion equation; generalized moment expansion of correlation functions; noise-induced limit cycles; time series analysis; diffusion-controlled reactions; classical dynamics under the influence of stochastic forces; observables connected with Brownian transport, echoes, and hysteresis; spin-boson model. Examples from biological physics and theoretical condensed matter physics. Prerequisite: PHYS 504 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/554"
+    },
+    {
+      "course": "PHYS",
+      "code": "560",
+      "name": "PHYS 560 Condensed Matter Physics I credit: 4 Hours.",
+      "description": "Crystalline perfection, free-electron gas, screening, plasma oscillations, and dielectric response; Bloch electrons, Brillouin zones, and band structure; semiconductors, intrinsic and extrinsic, with applications; phonons, elasticity, and anharmonicity; ferromagnetism and second-order phase transitions; superconductivity. Prerequisite: PHYS 427 and PHYS 580 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/560"
+    },
+    {
+      "course": "PHYS",
+      "code": "561",
+      "name": "PHYS 561 Condensed Matter Physics II credit: 4 Hours.",
+      "description": "Hartree-Fock theory and electron-electron interactions; electron-phonon interactions; electron dynamics and transport; BCS theory of superconductivity; elastic properties; thermal properties due to anharmonicity; defects in solids. Prerequisite: PHYS 560 and PHYS 581 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/561"
+    },
+    {
+      "course": "PHYS",
+      "code": "563",
+      "name": "PHYS 563 Phase Transitions credit: 4 Hours.",
+      "description": "Phenomenology of phase transitions, scaling, critical behavior, and multi-criticality; Landau theory of phase transitions; renormalization group methods, including lattice models and epsilon-expansion; numerical methods; critical dynamics; selected additional topics. Prerequisite: PHYS 504 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/563"
+    },
+    {
+      "course": "PHYS",
+      "code": "565",
+      "name": "PHYS 565 Theory of Semicond & Devices credit: 4 Hours.",
+      "description": "Same as ECE 535 . See ECE 535 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/565"
+    },
+    {
+      "course": "PHYS",
+      "code": "567",
+      "name": "PHYS 567 Geometry and Topology in Modern Electronic Structure Theory credit: 3 Hours.",
+      "description": "Introduction to the role of crystal symmetries and Berry phases in modern condensed matter physics. Topics include group theory and representation theory, space groups and their representations, electric polarization, Wannier functions, topological insulators, the quantum Hall effect, and the theory of band representations. Prerequisite: PHYS 560 or consent of instructor. Restricted to Graduate students.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/567"
+    },
+    {
+      "course": "PHYS",
+      "code": "569",
+      "name": "PHYS 569 Emergent States of Matter credit: 4 Hours.",
+      "description": "Consequences of broken symmetry in condensed matter, the emergence of novel ground states, and the nature of the excitations that arise. Examination of specific systems such as superconductivity, superfluidity, Bose-Einstein condensates, the quantum Hall states, liquid crystals, biological systems and patterns in Rayleigh-Benard convection. Prerequisite: PHYS 504 and PHYS 580 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/569"
+    },
+    {
+      "course": "PHYS",
+      "code": "570",
+      "name": "PHYS 570 Subatomic Physics credit: 4 Hours.",
+      "description": "Nuclear systematics, nucleon-nucleon interaction, shell model, and single-particle and collective excitations; hadron spectroscopy, hadronic quantum numbers, quark-parton model, and hadron dynamics; weak interactions. Prerequisite: PHYS 580 ; concurrent registration in PHYS 581 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/570"
+    },
+    {
+      "course": "PHYS",
+      "code": "575",
+      "name": "PHYS 575 Particle Physics I credit: 4 Hours.",
+      "description": "Basic calculations in elementary particle theory. Quantum electrodynamics, quantum chromodynamics, and the Glashow-Weinberg-Salam theory of weak and electromagnetic interactions as applied to the phenomenology of particle decays and high energy reactions. Prerequisite: Recommended: credit or concurrent registration in PHYS 582 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/575"
+    },
+    {
+      "course": "PHYS",
+      "code": "576",
+      "name": "PHYS 576 Particle Physics II credit: 4 Hours.",
+      "description": "Continuation of PHYS 575 . Current topics in particle theory. Typically three or four different subjects in depth which may change with each offering. Prerequisite: PHYS 575 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/576"
+    },
+    {
+      "course": "PHYS",
+      "code": "580",
+      "name": "PHYS 580 Quantum Mechanics I credit: 4 Hours.",
+      "description": "Second course in quantum mechanics. Operators, state vectors, and the formal structure of quantum theory; operator treatments of simple systems; angular momentum and vector addition coefficients; stationary state perturbation theory; introduction to scattering theory for particles without spin, partial wave analysis, and Born approximation; examples taken from atomic, nuclear, and elementary particle physics. Prerequisite: PHYS 485 or PHYS 487 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/580"
+    },
+    {
+      "course": "PHYS",
+      "code": "581",
+      "name": "PHYS 581 Quantum Mechanics II credit: 4 Hours.",
+      "description": "Spin and identical particles, simple many-particle systems and elements of second-quantization theory; time-dependent processes, radiative transitions, and quantization of the electromagnetic field; scattering of particles with spin; polarization; introduction to the Klein-Gordon and Dirac equations and properties of simple relativistic systems. Prerequisite: PHYS 580 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/581"
+    },
+    {
+      "course": "PHYS",
+      "code": "582",
+      "name": "PHYS 582 General Field Theory credit: 4 Hours.",
+      "description": "Standard techniques of field theory as used by experimenters and theorists; relativistic quantum mechanics of a single particle; Lagrangian field theories, perturbation theory, and calculation of lowest-order processes; introduction to Feynman diagrams and higher order processes; examples taken from quantum electrodynamics, solid-state and elementary particle physics, and many-body theory. Prerequisite: PHYS 581 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/582"
+    },
+    {
+      "course": "PHYS",
+      "code": "583",
+      "name": "PHYS 583 Advanced Field Theory credit: 4 Hours.",
+      "description": "Quantization and Feynman path integral; gauge theories and renormalization; renormalization group with applications to particle physics and critical phenomena; approximation methods and recent developments. Prerequisite: PHYS 582 .",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/583"
+    },
+    {
+      "course": "PHYS",
+      "code": "590",
+      "name": "PHYS 590 Secondary Physics Curriculum Design for In-Service Teachers I credit: 3 Hours.",
+      "description": "First course of three physics curriculum design courses for in-service high school physics educators. Introduction to pedagogies and materials used in the introductory Physics courses at U of I, and their development. Adaptation and integration of these pedagogies and materials into the unique needs of the high school classroom. Reading and reflection on education research literature. Topics include: equitable grading; purposeful design and development of learning cycles to develop students’ deeper learning of physics concepts. Prerequisite: Must be an in-service high school teacher who typically carries 1 or more physics preps on their course schedule.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/590"
+    },
+    {
+      "course": "PHYS",
+      "code": "591",
+      "name": "PHYS 591 Secondary Physics Curriculum Design for In-Service Teachers II credit: 3 Hours.",
+      "description": "Continuation of PHYS 590 with instructional focus on spring semester content. Continued curricular material development through selectively adapting and integrating pedagogies and instructional materials used in the introductory Physics courses at U of I into their unique high school classroom contexts. Prerequisite: PHYS 590 or permission from instructor. Must be an in-service high school teacher who typically carries 1 or more physics preps on their course schedule.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/591"
+    },
+    {
+      "course": "PHYS",
+      "code": "592",
+      "name": "PHYS 592 Secondary Physics Curriculum Design for In-Service Teachers III credit: 3 Hours.",
+      "description": "Continuation of PHYS 591 with instructional focus on fall semester content. Continued curricular material development through selectively adapting and integrating pedagogies and instructional materials used in the introductory Physics courses at U of I into their unique high school classroom contexts. Includes professional development related capstone project. This course has a two-week synchronous participation requirement, with the option to participate remotely or in-person. Prerequisite: PHYS 591 or instructor permission. Must be an in-service high school teacher who typically carries 1 or more physics preps on their course schedule.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/592"
+    },
+    {
+      "course": "PHYS",
+      "code": "593",
+      "name": "PHYS 593 Introduction to Quantum Information Science for Curriculum Design credit: 3 Hours.",
+      "description": "The first in a series of two physics curriculum design courses on quantum information science for in-service high school physics educators. Teachers will be introduced to quantum information science and technology concepts such as entanglement and quantum bits. They will co-develop lesson ideas that integrate quantum concepts into standard curricula, with one class per week dedicated to collaborative activities. Evaluation will be based on lesson-associated handouts, worksheets, self-reflections, and lesson plan documentation. Prerequisite: For students in the Masters of Science in Teaching of Physics program, or consent of the instructor.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/593"
+    },
+    {
+      "course": "PHYS",
+      "code": "594",
+      "name": "PHYS 594 Quantum Information Science Curricular Development and Delivery credit: 3 Hours.",
+      "description": "The second in a series of two physics curriculum design courses on quantum information science for in-service high school physics educators. Teachers will co-design and develop a reformed curriculum that incorporates quantum standards. As a final project they will implement one lesson in the last few weeks of the course, which will be recorded and presented for reflection, feedback, and discussion. Evaluation will be based on handouts, worksheets, self-reflections, and lesson plan documentation. Prerequisite: PHYS 593 or the equivalent of PHYS 486 . For students in the Masters of Science in Teaching of Physics program, or consent of the instructor.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/594"
+    },
+    {
+      "course": "PHYS",
+      "code": "595",
+      "name": "PHYS 595 Communicating Scientific Research credit: 4 Hours.",
+      "description": "Helps graduate students in science and engineering improve their scientific writing and presentation skills through instruction and detailed feedback on a variety of technical writing and presentation styles common in science and engineering practice. These assignments include a journal-style research paper, an NSF-style proposal, an editor cover letter, a referee report, and journal club and research presentations. In class weekly \"Writing Workshop\" assignments also offer students experience reading and revising technical material and correcting common rhetorical errors.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/595"
+    },
+    {
+      "course": "PHYS",
+      "code": "596",
+      "name": "PHYS 596 Graduate Physics Orientation credit: 1 Hour.",
+      "description": "Introduction to research in the Department of Physics. Advice on choosing a field of research and finding a research advisor. Faculty-presented overviews of the major areas of research available in the Physics Department. General discussions on instructional topics as well as ethics in teaching and sciences.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/596"
+    },
+    {
+      "course": "PHYS",
+      "code": "597",
+      "name": "PHYS 597 Individual Study credit: 1 to 16 Hours.",
+      "description": "Individual study in a subject not covered in course offerings may be arranged for credit by registration under this number. May be repeated. 2 to 16 hours for full term; 1 to 8 hours for half-term. Prerequisite: Consent of instructor.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/597"
+    },
+    {
+      "course": "PHYS",
+      "code": "598",
+      "name": "PHYS 598 Special Topics in Physics credit: 1 to 4 Hours.",
+      "description": "Subject offerings of new and developing areas of knowledge in physics intended to augment the existing curriculum. See Class Schedule or departmental course information for topics and prerequisites. May be repeated in the same or separate terms if topics vary.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/598"
+    },
+    {
+      "course": "PHYS",
+      "code": "599",
+      "name": "PHYS 599 Thesis Research credit: 0 to 16 Hours.",
+      "description": "Approved for S/U grading only. May be repeated in the same term or in separate terms.",
+      "url": "https://courses.illinois.edu/schedule/terms/PHYS/599"
+    },
+  {
+    "course": "CHEM",
+    "code": "101",
+    "name": "CHEM 101 Introductory Chemistry",
+    "description": "[IAI Code: P1902] Introduction to the basic concepts and language of chemistry; lectures, discussions, and lab. Preparatory chemistry course for students who require additional background before enrolling in CHEM 102. This course has been approved for graduation credit for all students in the College of LAS. Students in other colleges should check with their college office. Additional fees may apply. See Class Schedule. Prerequisite: 2.5 years of high school mathematics, or credit or concurrent registration in MATH 112."
+  },
+  {
+    "course": "CHEM",
+    "code": "102",
+    "name": "CHEM 102 General Chemistry I",
+    "description": "[IAI Code: CHM911] For students who have some prior knowledge of chemistry. Principles governing atomic structure, bonding, states of matter, stoichiometry, and chemical equilibrium. Credit is not given toward graduation for: Credit is not given for both CHEM 102 and CHEM 202. Prerequisite: Credit in or exemption from MATH 112; one year of high school chemistry or equivalent. All students enrolled in CHEM 102 should also enroll in CHEM 103."
+  },
+  {
+    "course": "CHEM",
+    "code": "103",
+    "name": "CHEM 103 General Chemistry Lab I",
+    "description": "[IAI Code: P1902 with Chem 102] Laboratory studies to accompany CHEM 102. Additional fees may apply. See Class Schedule. Credit is not given toward graduation for: CHEM 103 and CHEM 203. Prerequisite: Credit or concurrent registration in CHEM 102 is required."
+  },
+  {
+    "course": "CHEM",
+    "code": "104",
+    "name": "CHEM 104 General Chemistry II",
+    "description": "[IAI Code: CHM912] Lecture and discussions. Chemistry of materials, including organic and biological substances, chemical energetics and equilibrium, chemical kinetics, and electrochemistry. Credit is not given toward graduation for: Credit is not given for both CHEM 104 and CHEM 204. Prerequisite: CHEM 102 or CHEM 202 or advanced placement credit for one semester of college-level chemistry. All students enrolled in CHEM 104 should also enroll in CHEM 105."
+  },
+  {
+    "course": "CHEM",
+    "code": "105",
+    "name": "CHEM 105 General Chemistry Lab II",
+    "description": "[IAI Code: CHM912] Laboratory studies to accompany CHEM 104. Additional fees may apply. See Class Schedule. Credit is not given toward graduation for: CHEM 105 and CHEM 205. Prerequisite: CHEM 102 and CHEM 103. Credit or concurrent registration in CHEM 104 is required."
+  },
+  {
+    "course": "CHEM",
+    "code": "108",
+    "name": "CHEM 108 Chemistry, Everyday Phenomena",
+    "description": "[IAI Code: P1903] Introduces the student to the basic applications of chemistry in everyday life. Topics covered include climate change, radioactive isotopes, isolation of elements, polymers, and catalysis. Credit in CHEM 108 does not count toward Chemistry requirements for students in the Specialized Curriculum in Chemistry, the Science and Letters Chemistry major, the Chemistry Teaching Option, or the Chemistry minor; however the course may be taken by students in any of these groups for general education hours. Prerequisite: Credit or concurrent registration in MATH 112."
+  },
+  {
+    "course": "CHEM",
+    "code": "197",
+    "name": "CHEM 197 Individual Study Freshman",
+    "description": "Individual study of problems related to chemistry or research not necessarily leading to a senior thesis. May be repeated in separate terms to a maximum of 4 hours. A maximum of 2 hours may be used toward the major. A maximum of 18 hours of CHEM 197, CHEM 297, CHEM 397, CHEM 497 and/or CHEM 499 may be used toward the degree. Prerequisite: Chemistry faculty approval required to register."
+  },
+  {
+    "course": "CHEM",
+    "code": "199",
+    "name": "CHEM 199 Undergraduate Open Seminar",
+    "description": "Approved for letter and S/U grading. May be repeated."
+  },
+  {
+    "course": "CHEM",
+    "code": "202",
+    "name": "CHEM 202 Accelerated Chemistry I",
+    "description": "Lectures and discussions. Beginning chemistry course for students in the chemical sciences and others with strong high school chemistry and mathematics preparation. Chemical calculations, structure, bonding and equilibrium. Credit is not given for both CHEM 202 and CHEM 102. Prerequisite: Credit or concurrent registration in MATH 220 or MATH 221; concurrent registration in CHEM 203."
+  },
+  {
+    "course": "CHEM",
+    "code": "203",
+    "name": "CHEM 203 Accelerated Chemistry Lab I",
+    "description": "Companion laboratory course to CHEM 202. Comprehensive skills-oriented approach to learning laboratory technique and safety. Additional fees may apply. See Class Schedule. Students may receive no more than two credit hours for both this course and CHEM 103. Prerequisite: Concurrent registration or credit in CHEM 202 or consent of instructor."
+  },
+  {
+    "course": "CHEM",
+    "code": "204",
+    "name": "CHEM 204 Accelerated Chemistry II",
+    "description": "Continuation of CHEM 202. Lectures and discussions. Emphasizes chemical thermodynamics, equilibrium, chemical kinetics, and coordination chemistry. Prerequisite: CHEM 202 and/or CHEM 203 and concurrent registration in CHEM 205, or consent of instructor."
+  },
+  {
+    "course": "CHEM",
+    "code": "205",
+    "name": "CHEM 205 Accelerated Chemistry Lab II",
+    "description": "Laboratory and discussion. Includes experiments in qualitative analysis, inorganic synthesis, and kinetics as well as an individual project. Additional fees may apply. See Class Schedule. Credit is not given toward graduation for: CHEM 205 and CHEM 223. Prerequisite: Concurrent registration in CHEM 204 or consent of department."
+  },
+  {
+    "course": "CHEM",
+    "code": "222",
+    "name": "CHEM 222 Quantitative Analysis Lecture",
+    "description": "Fundamentals of quantitative analysis, chemical equilibrium and kinetics. This lecture course is intended to accompany CHEM 223. Students with credit in CHEM 222 can receive credit for CHEM 203. Prerequisite: CHEM 104 and CHEM 105 or equivalent."
+  },
+  {
+    "course": "CHEM",
+    "code": "223",
+    "name": "CHEM 223 Quantitative Analysis Lab",
+    "description": "Laboratory course covers the fundamentals of quantitative analysis, equilibrium and kinetics. Additional fees may apply. See Class Schedule. Credit is not given for both CHEM 223 and CHEM 205. Prerequisite: Credit or concurrent registration in CHEM 222."
+  },
+  {
+    "course": "CHEM",
+    "code": "232",
+    "name": "CHEM 232 Elementary Organic Chemistry I",
+    "description": "Presents structural and mechanistic chemistry with emphasis on applications of this material to closely related areas. For students in agricultural, nutritional and biological sciences, as well as premedical, predental, and preveterinary programs. One-term survey course; may be followed by CHEM 332. Credit is not given for both CHEM 232 and CHEM 236. 3 hours of credit is an option for those not registered in a discussion-recitation section. 4 hours of credit requires registration in a discussion-recitation section and a live lecture or an online section. Prerequisite: CHEM 104 and CHEM 105, or CHEM 204."
+  },
+  {
+    "course": "CHEM",
+    "code": "233",
+    "name": "CHEM 233 Elementary Organic Chem Lab I",
+    "description": "Basic laboratory techniques in organic chemistry are presented with emphasis on the separation, isolation, and purification of organic compounds. For students in agricultural science, dairy technology, food technology, nutrition, dietetics, premedical, predental, and preveterinary programs. Additional fees may apply. See Class Schedule. Credit is not given toward graduation for: CHEM 233 and CHEM 237. Prerequisite: Credit or concurrent registration in CHEM 232."
+  },
+  {
+    "course": "CHEM",
+    "code": "236",
+    "name": "CHEM 236 Fundamental Organic Chem I",
+    "description": "Fundamental structural, synthetic, and mechanistic organic chemistry is presented. For students whose major is chemistry or for those in the specialized curricula in chemistry or chemical engineering. The first term of a two-term integrated sequence (to be followed by CHEM 436). This lecture course is intended to accompany CHEM 237. Credit is not given for both CHEM 236 and CHEM 232. Prerequisite: Completion of CHEM 104 with a B- or higher, or completion of CHEM 204, or completion of CHEM 222 and CHEM 223."
+  },
+  {
+    "course": "CHEM",
+    "code": "237",
+    "name": "CHEM 237 Structure and Synthesis",
+    "description": "Laboratory course introduces synthesis and the basic techniques for the separation, isolation and purification of organic and inorganic compounds. Additional fees may apply. See ClassSchedule. Credit is not given toward graduation for: CHEM 237 and CHEM 233. Prerequisite: Credit or concurrent registration in CHEM 236."
+  },
+  {
+    "course": "CHEM",
+    "code": "293",
+    "name": "CHEM 293 Cooperative Education Practice",
+    "description": "Off-campus cooperative practice of chemistry or chemical engineering in industrial or governmental facilities. Each chemistry or chemical engineering student participating in cooperative education must register for CHEM 293 for each off-campus term. Same as CHBE 202. Approved for S/U grading only. Prerequisite: Acceptance into the School of Chemical Sciences Cooperative Education Program."
+  },
+  {
+    "course": "CHEM",
+    "code": "295",
+    "name": "CHEM 295 Chemistry Internship",
+    "description": "Full-time practice of chemical science in an off-campus industrial setting or research laboratory environment. Summary report required. Approved for S/U grading only. May be repeated. Prerequisite: Completion of freshman year or equivalent, or consent of Director of Cooperative Education in Chemistry."
+  },
+  {
+    "course": "CHEM",
+    "code": "297",
+    "name": "CHEM 297 Individual Study Sophomore",
+    "description": "Individual study of problems related to chemistry or research not necessarily leading to a senior thesis. May be repeated in separate terms. A maximum of 6 hours may be used toward the major. A maximum of 18 hours of CHEM 197, CHEM 297, CHEM 397, CHEM 497 and/or CHEM 499 may be used toward the degree. Prerequisite: Chemistry faculty approval required to register."
+  },
+  {
+    "course": "CHEM",
+    "code": "312",
+    "name": "CHEM 312 Inorganic Chemistry",
+    "description": "Basic chemical bonding in molecules, introduction to symmetry, chemistry of the main group elements, coordination chemistry of the transition elements, organometallic chemistry, solid state chemistry, bioinorganic chemistry, chemistry of the lanthanide and actinide elements. Prerequisite: CHEM 232 or CHEM 236."
+  },
+  {
+    "course": "CHEM",
+    "code": "315",
+    "name": "CHEM 315 Instrumental Chem Systems Lab",
+    "description": "Laboratory course emphasizes the application of modern instrumental techniques for characterizing the kinetic behavior and equilibrium properties of chemical systems. Prerequisite: Either CHEM 237 or both CHEM 223 and CHEM 233."
+  },
+  {
+    "course": "CHEM",
+    "code": "317",
+    "name": "CHEM 317 Inorganic Chemistry Lab",
+    "description": "Emphasizes modern techniques for the synthesis, purification, and characterization of inorganic and organometallic compounds. There are three components to the course: lectures on laboratory methodology and reporting, laboratory experiments, and report writing. The final third of the course is dedicated to special individualized projects. Additional fees may apply. See Class Schedule. Prerequisite: CHEM 312; completion of campus Composition I general education requirement."
+  },
+  {
+    "course": "CHEM",
+    "code": "332",
+    "name": "CHEM 332 Elementary Organic Chem II",
+    "description": "Continuation of CHEM 232 focuses on advanced organic chemistry synthesis, mechanisms, and history, and its applications to peptide and protein sciences, carbohydrate chemistry, and DNA structure, repair and enzymatic processes. This course should not be taken by students who have completed CHEM 236. Credit is not given toward graduation for: both CHEM 332 and CHEM 436. Prerequisite: CHEM 232."
+  },
+  {
+    "course": "CHEM",
+    "code": "360",
+    "name": "CHEM 360 Chemistry of the Environment",
+    "description": "Study of the chemistry of the atmosphere, the chemistry of soil and minerals in the Earth's crust, chemistry of natural waters, agricultural chemicals and organic pollutants, and topics related to energy use. Prerequisite: One year of general chemistry (CHEM 102, CHEM 103, CHEM 104, and CHEM 105 or CHEM 202, CHEM 203, CHEM 204, and CHEM 205) and one semester of organic chemistry (CHEM 232 or CHEM 236). The organic chemistry class may be taken concurrently with CHEM 360."
+  },
+  {
+    "course": "CHEM",
+    "code": "397",
+    "name": "CHEM 397 Individual Study Junior",
+    "description": "Individual study of problems related to chemistry or research not necessarily leading to a senior thesis. May be repeated in separate terms. A maximum of 6 hours may be used toward the major. A maximum of 18 hours of CHEM 197, CHEM 297, CHEM 397, CHEM 497 and/or CHEM 499 may be used toward the degree. Prerequisite: Chemistry faculty approval required to register"
+  },
+  {
+    "course": "CHEM",
+    "code": "420",
+    "name": "CHEM 420 Instrumental Characterization",
+    "description": "Lecture course covers the fundamentals of instrumental characterization including: nuclear magnetic resonance spectroscopy, potentiometry, voltammetry, atomic and molecular spectroscopy, mass spectrometry, and gas and liquid chromatography. 2 undergraduate hours. 2 graduate hours. Prerequisite: CHEM 440; or credit or concurrent registration in CHEM 442; or consent of the instructor."
+  },
+  {
+    "course": "CHEM",
+    "code": "436",
+    "name": "CHEM 436 Fundamental Organic Chem II",
+    "description": "Course is the second term of a two-term integrated sequence and should be taken the term following enrollment in CHEM 236. 3 undergraduate hours. 3 graduate hours. Credit is not given for both CHEM 436 and CHEM 332. Prerequisite: CHEM 236 and CHEM 237; or CHEM 232 and CHEM 233 with consent of instructor."
+  },
+  {
+    "course": "CHEM",
+    "code": "437",
+    "name": "CHEM 437 Organic Chemistry Lab",
+    "description": "Laboratory experiments in organic chemistry with emphasis on synthesis, purification and spectroscopic identification of organic compounds. Additional fees may apply. See Class Schedule. 3 undergraduate hours. 3 graduate hours. Prerequisite: CHEM 233 or CHEM 237 and credit or concurrent registration in CHEM 332 or CHEM 436."
+  },
+  {
+    "course": "CHEM",
+    "code": "440",
+    "name": "CHEM 440 Physical Chemistry Principles",
+    "description": "One-term course in physical chemistry emphasizing topics most important to students in the biological and agricultural sciences. Not open to students in the specialized curricula in chemistry and chemical engineering. Laboratory experience in this area provided by CHEM 315 to be taken preferably after CHEM 440. 4 undergraduate hours. 4 graduate hours. Prerequisite: Completion of either CHEM 104 or CHEM 204, completion of either PHYS 102 or PHYS 212, and completion of MATH 241 or equivalent calculus including partial derivatives."
+  },
+  {
+    "course": "CHEM",
+    "code": "442",
+    "name": "CHEM 442 Physical Chemistry I",
+    "description": "Lectures and problems focusing on microscopic properties. CHEM 442 and CHEM 444 constitute a year-long study of chemical principles. CHEM 442 focuses on quantum chemistry, atomic and molecular structure, spectroscopy and dynamics. 4 undergraduate hours. 4 graduate hours. Credit is not given toward graduation for: Credit is not given for both CHEM 442 and PHYS 485. Prerequisite: CHEM 204 or CHEM 222; MATH 225, MATH 257, or MATH 415, and a minimal knowledge of differential equations, or equivalent; and PHYS 211, PHYS 212, and PHYS 214 or equivalent."
+  },
+  {
+    "course": "CHEM",
+    "code": "444",
+    "name": "CHEM 444 Physical Chemistry II",
+    "description": "Lecture and problems focusing on microscopic properties. CHEM 442 and CHEM 444 constitute a year-long study of chemical principles. CHEM 444 focuses on thermodynamics, statistical mechanics and kinetics from single molecules to the bulk, in gases and in the condensed phase. 4 undergraduate hours. 4 graduate hours. Credit is not given for CHEM 444 and MSE 401 or PHYS 427. Prerequisite: CHEM 204 or CHEM 222; MATH 225, MATH 257, or MATH 415, and a minimal knowledge of differential equations, or equivalent; and PHYS 211, PHYS 212, and PHYS 214 or equivalent."
+  },
+  {
+    "course": "CHEM",
+    "code": "445",
+    "name": "CHEM 445 Physical Principles Lab I",
+    "description": "Laboratory course featuring experiments of interest to chemists and biochemists. Examples of experiments may include, but are not limited to, electron paramagnetic resonance (EPR) spectroscopy; Fourier-transform infrared (FT-IR) spectroscopy; X-ray diffraction; differential scanning calorimetry (DSC); 1D and 2D Fourier-transform nuclear magnetic resonance (FT-NMR) spectroscopy; and computational quantum chemistry (QM). This course provides hands-on experience with instrumental and computational techniques that are frequently used in both industrial and academic research and will be of interest to students proposing to carry out work in any area of chemistry and in related disciplines. 2 undergraduate hours. 2 graduate hours. Prerequisite: Credit for or concurrent registration in CHEM 440, CHEM 442 or CHEM 472 (same as BIOC 446 or MCB 446) or consent of instructor."
+  },
+  {
+    "course": "CHEM",
+    "code": "447",
+    "name": "CHEM 447 Physical Principles Lab II",
+    "description": "Laboratory course featuring experiments of interest to chemists and biochemists. Examples of experiments may include, but are not limited to, molecular mechanics/molecular dynamics (MM/MD) simulations of proteins; Raman spectroscopy; low-energy electron diffraction (LEED); bomb calorimetry; nuclear magnetic resonance imaging (MRI), and enzyme kinetics and inhibition. This course provides hands-on experience with instrumental and computational techniques that are frequently used in both industrial and academic research and will be of interest to students proposing to carry out work in any area of chemistry and in related disciplines. 2 undergraduate hours. 2 graduate hours. Prerequisite: Credit for or concurrent registration in CHEM 440 or CHEM 442 or consent of instructor."
+  },
+  {
+    "course": "CHEM",
+    "code": "452",
+    "name": "CHEM 452 Data Science for Chemistry and Engineering",
+    "description": "Same as CHBE 413. See CHBE 413."
+  },
+  {
+    "course": "CHEM",
+    "code": "472",
+    "name": "CHEM 472 Physical Biochemistry",
+    "description": "Same as MCB 446 and BIOC 446. See BIOC 446."
+  },
+  {
+    "course": "CHEM",
+    "code": "474",
+    "name": "CHEM 474 Drug Discovery & Development",
+    "description": "Lecture course on fundamentals of drug discovery and development. Topics include case studies of top-selling, mechanistically diverse drugs, chemistry of drug contraindications, structural biology of drug targets, mechanisms of drug resistance, and drug metabolism and toxicity. 3 undergraduate hours. 3 graduate hours. Prerequisite: CHEM 332 or CHEM 436; and MCB 354 or MCB 450, or consent of instructor."
+  },
+  {
+    "course": "CHEM",
+    "code": "480",
+    "name": "CHEM 480 Polymer Chemistry",
+    "description": "Same as MSE 457. See MSE 457."
+  },
+  {
+    "course": "CHEM",
+    "code": "482",
+    "name": "CHEM 482 Polymer Physics",
+    "description": "Same as MSE 458. See MSE 458."
+  },
+  {
+    "course": "CHEM",
+    "code": "483",
+    "name": "CHEM 483 Solid State Structural Anlys",
+    "description": "Lectures and laboratory on various aspects of X-ray diffraction studies of solids; topics include the properties of crystals, symmetry, diffraction techniques, data collection methods, and the determination and refinement of crystal structures. 4 undergraduate hours. 4 graduate hours. Prerequisite: CHEM 442 or consent of instructor."
+  },
+  {
+    "course": "CHEM",
+    "code": "488",
+    "name": "CHEM 488 Surfaces and Colloids",
+    "description": "Same as MSE 480. See MSE 480."
+  },
+  {
+    "course": "CHEM",
+    "code": "492",
+    "name": "CHEM 492 Special Topics in Chemistry",
+    "description": "Open to advanced undergraduates and graduate students. Deals with subjects not ordinarily covered by regularly scheduled courses. 1 to 3 undergraduate hours. 1 to 3 graduate hours. Approved for letter and S/U grading. Prerequisite: Credit or concurrent registration in any 400-level course in chemistry."
+  },
+  {
+    "course": "CHEM",
+    "code": "494",
+    "name": "CHEM 494 Lab Safety Fundamentals",
+    "description": "Same as MSE 492. See MSE 492."
+  },
+  {
+    "course": "CHEM",
+    "code": "495",
+    "name": "CHEM 495 Teaching Secondary Chemistry",
+    "description": "Intended for undergraduates working toward certification to teach high school chemistry and graduate students working towards a Master's degree in the Teaching of Chemistry. Course aims to provide future teachers with hands-on experience in conducting laboratory experiments, demonstrations, and teaching strategies. 4 undergraduate hours. 4 graduate hours. Course does not count toward the eleven advanced hours in chemistry required in the specialized curriculum, nor does it apply to coursework required for the Ph.D. in Chemistry. Prerequisite: Undergraduate background in general chemistry and credit or concurrent enrollment in CI 403."
+  },
+  {
+    "course": "CHEM",
+    "code": "497",
+    "name": "CHEM 497 Individual Study Senior",
+    "description": "Individual study of problems related to chemistry or research not necessarily leading to a senior thesis. to 3 undergraduate hours. No graduate credit. May be repeated in separate terms. A maximum of 6 hours may be used toward the major. A maximum of 18 hours of CHEM 197, CHEM 297, CHEM 397, CHEM 497 and/or CHEM 499 may be used toward the degree. Prerequisite: Chemistry faculty approval required to register."
+  },
+  {
+    "course": "CHEM",
+    "code": "499",
+    "name": "CHEM 499 Senior Thesis",
+    "description": "Research with thesis, under the direction of a senior staff member in chemistry. Normally the student takes two terms of CHEM 499 in the senior year. 2 to 6 undergraduate hours. No graduate credit. May be repeated up to 10 hours in separate terms. CHEM 499 is recommended for all those who plan to do research and graduate study and it is a prerequisite for graduation with distinction in chemistry. In the term preceding their initial enrollment, those interested in taking the course should consult with their advisers and with the graduate adviser for the area of interest in which they plan to work. A maximum of 10 hours may be counted toward graduation and a thesis must be presented for credit to be received."
+  },
+  {
+    "course": "CHEM",
+    "code": "512",
+    "name": "CHEM 512 Advanced Inorganic Chemistry",
+    "description": "Descriptive chemistry of the main group and transition elements, reactions and reaction mechanisms of inorganic systems, and electronic structure of inorganic molecules and solids. Prerequisite: CHEM 312 or approval of instructor."
+  },
+  {
+    "course": "CHEM",
+    "code": "515",
+    "name": "CHEM 515 Inorganic Chemistry Seminar",
+    "description": "Required of all Chemistry graduate students whose area is inorganic chemistry. Prerequisite: Enrollment is allowed only by second-year graduate students who are presenting their Ph.D. literature seminar during that semester. Undergraduate students are not eligible to enroll in this course."
+  },
+  {
+    "course": "CHEM",
+    "code": "516",
+    "name": "CHEM 516 Physical Inorganic Chemistry",
+    "description": "Includes group theory and use of physical methods to provide information about the geometry, electronic structures, and reactivity of inorganic compounds in solution; emphasizes NMR and ESR. Prerequisite: CHEM 444."
+  },
+  {
+    "course": "CHEM",
+    "code": "517",
+    "name": "CHEM 517 Advanced Inorganic Chem Lab",
+    "description": "Specialized laboratory techniques; more difficult inorganic syntheses. Prerequisite: Credit or concurrent registration in one of the lecture courses in inorganic chemistry in the 500 series."
+  },
+  {
+    "course": "CHEM",
+    "code": "518",
+    "name": "CHEM 518 Topics in Inorganic Chemistry",
+    "description": "Advanced course dealing with a subject not ordinarily covered by regularly scheduled courses, such as organometallic chemistry, advanced ligand field theory and molecular orbital theory of inorganic compounds, kinetics and mechanisms of inorganic reactions, etc. May be repeated. Prerequisite: CHEM 516 or consent of instructor."
+  },
+  {
+    "course": "CHEM",
+    "code": "520",
+    "name": "CHEM 520 Advanced Analytical Chemistry",
+    "description": "Treatment of the basic issues of importance in modern analytical chemistry. Topics include basic chemical and measurement concepts, measurement instrumentation and techniques, and principles, tools, and applications in spectroscopy, electrochemistry, separations, sensors, mass spectroscopy and surface characterization. Prerequisite: CHEM 315, CHEM 420, and CHEM 444."
+  },
+  {
+    "course": "CHEM",
+    "code": "522",
+    "name": "CHEM 522 Experimental Spectroscopy",
+    "description": "Principles and applications of spectroscopic measurements and instrumentation. Atomic and molecular absorption, emission, fluorescence, and scattering, emphasizing physical interpretation of experimental data. Prerequisite: General physics and chemistry equivalent to a major in physical sciences for a bachelor's degree."
+  },
+  {
+    "course": "CHEM",
+    "code": "524",
+    "name": "CHEM 524 Electrochemical Methods",
+    "description": "Structure of the metal solution interface. Electrochemical and physical methods for probing metal/solution interface. Electroanalysis. Principles of electrochemical instrumentation for electroanalysis. Electrode materials. Electrochemical surface science and electrocatalysis. Prerequisite: General physics and chemistry equivalent to a major for a bachelor's degree."
+  },
+  {
+    "course": "CHEM",
+    "code": "525",
+    "name": "CHEM 525 Analytical Chemistry Seminar",
+    "description": "Required of all Chemistry graduate students whose area is analytical chemistry. Prerequisite: Enrollment is allowed only by second-year graduate students who are presenting their Ph.D. literature seminar during that semester. Undergraduate students are not eligible to enroll in this course."
+  },
+  {
+    "course": "CHEM",
+    "code": "530",
+    "name": "CHEM 530 Structure and Spectroscopy",
+    "description": "Advanced survey of structure determination in organic chemistry with emphasis on NMR, IR, UV and mass spectroscopy. Prerequisite: CHEM 332 or CHEM 436."
+  },
+  {
+    "course": "CHEM",
+    "code": "532",
+    "name": "CHEM 532 Physical Organic Chemistry",
+    "description": "Advanced survey of physical organic chemistry. The emphasis is on structure and bonding in organic compounds; scope of reaction mechanisms, including reactive intermediates and how these mechanisms and intermediates are studied; and writing reasonable organic reaction mechanisms. Prerequisite: CHEM 332 or CHEM 436 and one year of physical chemistry."
+  },
+  {
+    "course": "CHEM",
+    "code": "534",
+    "name": "CHEM 534 Advanced Organic Synthesis",
+    "description": "Advanced survey of organic chemistry with emphasis on synthesis of organic compounds. Course content includes survey of important synthetic reactions, construction of fundamental subunits and illustrations of strategy and synthetic analysis. Prerequisite: CHEM 332 or CHEM 436."
+  },
+  {
+    "course": "CHEM",
+    "code": "535",
+    "name": "CHEM 535 Organic Chemistry Seminar",
+    "description": "Required of all Chemistry graduate students whose area is organic chemistry. Prerequisite: Enrollment is allowed only by second-year graduate students who are presenting their Ph.D. literature seminar during that semester. Undergraduate students are not eligible to enroll in this course."
+  },
+  {
+    "course": "CHEM",
+    "code": "538",
+    "name": "CHEM 538 Topics in Organic Chemistry",
+    "description": "Advanced course dealing with subject matter not ordinarily covered by regularly scheduled courses, such as natural product synthesis and biosynthesis, organic photochemistry, chemistry of special families of organic compounds, etc. May be repeated. Prerequisite: CHEM 532 and CHEM 534, both of which may be taken concurrently."
+  },
+  {
+    "course": "CHEM",
+    "code": "540",
+    "name": "CHEM 540 Quantum Mechanics",
+    "description": "The sequence, CHEM 540 and CHEM 542, is designed to give seniors and graduate students a unified treatment of quantum mechanics and spectroscopy on an advanced level. CHEM 540 covers the principles of formalism of quantum mechanics, as well as the solution of the Schrodinger equation for models and simple chemical systems. Prerequisite: CHEM 442 or equivalent."
+  },
+  {
+    "course": "CHEM",
+    "code": "542",
+    "name": "CHEM 542 Quantum Mech and Spectroscopy",
+    "description": "Continuation of CHEM 540. Focusing on molecular spectroscopy, nonlinear spectroscopy, kinetics and application of quantum mechanics to dissipative systems. Prerequisite: CHEM 540."
+  },
+  {
+    "course": "CHEM",
+    "code": "544",
+    "name": "CHEM 544 Statistical Thermodynamics",
+    "description": "Fundamentals of thermodynamics and statistical mechanics, covering equilibria, thermodynamic transforms, phase transitions, ensembles and non-equilibrium statistical mechanics, from single molecules to complex biological systems. Prerequisite: CHEM 442 and CHEM 444, or equivalent."
+  },
+  {
+    "course": "CHEM",
+    "code": "545",
+    "name": "CHEM 545 Physical Chemistry Seminar",
+    "description": "Required of all Chemistry graduate students whose area is physical chemistry. Prerequisite: Enrollment is allowed only by second-year graduate students who are presenting their Ph.D. literature seminar during that semester. Undergraduate students are not eligible to enroll in this course."
+  },
+  {
+    "course": "CHEM",
+    "code": "546",
+    "name": "CHEM 546 Advanced Statistical Mechanics",
+    "description": "Fundamentals of equilibrium statistical mechanics with selected applications to interacting classical fluids: dense gases, solutions, liquids, plasmas, and ionic solutions; introduction to nonequilibrium statistical mechanics and linear response theory. Prerequisite: CHEM 540 and CHEM 544, or equivalent, or consent of instructor."
+  },
+  {
+    "course": "CHEM",
+    "code": "548",
+    "name": "CHEM 548 Molecular Electronic Structure",
+    "description": "Theoretical basis of the electronic structure of atoms and molecules; molecular orbital concepts and self-consistent field theory; angular momentum and the full rotation group; electron correlation effects; and applications to electronic spectroscopy of organic molecules, detailed descriptions of chemical reactions, and molecular properties. Prerequisite: CHEM 540."
+  },
+  {
+    "course": "CHEM",
+    "code": "550",
+    "name": "CHEM 550 Advanced Quantum Dynamics",
+    "description": "The quantum mechanical and semi-classical description of time-dependent processes, including discussions of the time-dependent Schrodinger equation, approximations, interaction of matter with radiation, wave packets, elastic and inelastic scattering, and relaxation phenomena. Prerequisite: Concurrent registration in CHEM 540 or consent of instructor."
+  },
+  {
+    "course": "CHEM",
+    "code": "570",
+    "name": "CHEM 570 Concepts in Chemical Biology",
+    "description": "An overview of the concepts and methods utilized in research at the interface of chemistry and biology, and their application to contemporary problems in biological chemistry. Specific topics covered include, but are not limited to, chemical genetics, bioconjugation reactions, combinatorial chemistry, high-throughput screening, identifying biological targets of small-molecule compounds, combinatorial biosynthesis, sequence-specific DNA-binding compounds, activity-based protein profiling, anti-cancer agents, targeted therapeutics, phage display, and yeast-hybrid systems. Prerequisite: One year (two semesters) of undergraduate organic chemistry is required. One semester of undergraduate biochemistry or molecular biology is preferred."
+  },
+  {
+    "course": "CHEM",
+    "code": "572",
+    "name": "CHEM 572 Enzyme Reaction Mechanisms",
+    "description": "Introduction to the catalytic strategies used by enzymes for accelerating chemical reactions using a combination of kinetics, enzymology, and structural information. Application of gene databases to infer evolutionary relationships among catalytic mechanisms. Same as MCB 553. Prerequisite: Two semesters of undergraduate organic chemistry (CHEM 232 or CHEM 236 and CHEM 332 or CHEM 436) or consent of instructor."
+  },
+  {
+    "course": "CHEM",
+    "code": "575",
+    "name": "CHEM 575 Chemical Biology Seminar",
+    "description": "Required of all Chemistry graduate students whose area is chemical biology. Prerequisite: Enrollment is allowed only by second-year graduate students who are presenting their Ph.D. literature seminar during that semester. Undergraduate students are not eligible to enroll in this course."
+  },
+  {
+    "course": "CHEM",
+    "code": "576",
+    "name": "CHEM 576 Computational Chemical Biology",
+    "description": "Hands-on introduction to the simulation of biological molecules and bioinformatics. Topics included the principles of molecular modeling, molecular dynamics and monte carlo simulations, structure prediction in the context of structural and functional genomics, and the assembly of integrated biological systems. Course counts towards the CSE option. Same as BIOP 576 and CSE 576. Prerequisite: One semester of undergraduate biochemistry and statistical thermodynamics or consent of instructor. Recommended: proficiency in Matlab and CS 101 or equivalent."
+  },
+  {
+    "course": "CHEM",
+    "code": "582",
+    "name": "CHEM 582 Chemical Kinetics & Catalysis",
+    "description": "Same as CHBE 551. See CHBE 551."
+  },
+  {
+    "course": "CHEM",
+    "code": "584",
+    "name": "CHEM 584 Introduction to Materials Chem",
+    "description": "Processing of ceramics, metals, polymers, and semiconductors, both traditional and advanced, and their mechanical, electrical, magnetic, optical and thermal properties."
+  },
+  {
+    "course": "CHEM",
+    "code": "585",
+    "name": "CHEM 585 Materials Chemistry Seminar",
+    "description": "Required of all Chemistry graduate students whose area is materials chemistry. Prerequisite: Enrollment is allowed only by second-year graduate students who are presenting their Ph.D. literature seminar during that semester. Undergraduate students are not eligible to enroll in this course."
+  },
+  {
+    "course": "CHEM",
+    "code": "586",
+    "name": "CHEM 586 Surface Chemistry",
+    "description": "Same as CHBE 553. See CHBE 553."
+  },
+  {
+    "course": "CHEM",
+    "code": "588",
+    "name": "CHEM 588 Physical Methods Mat Chem",
+    "description": "Includes physical techniques for characterization in materials chemistry, including thermal analysis, electron microscopy, microprobe analysis and electron spectroscopies, adsorption and surface area measurements, and X-ray powder diffraction."
+  },
+  {
+    "course": "CHEM",
+    "code": "590",
+    "name": "CHEM 590 Special Topics in Chemistry",
+    "description": "Designed for students majoring or minoring in chemistry who wish to undertake individual studies of a non-research nature under the direction of a faculty member of the department. Approved for both letter and S/U grading. Prerequisite: Consent of instructor and written approval of department head. Staff for the course is the same as for CHEM 599."
+  },
+  {
+    "course": "CHEM",
+    "code": "591",
+    "name": "CHEM 591 Introductory Professional Development for Chemists",
+    "description": "Covers topics to prepare Chemistry graduate students for all aspects of graduate culture. The topics include how to be an effective TA, cultural competence and awareness that enable effective professional interactions with diverse scientists, understanding ethics in research, and becoming savvy in non-technical skills essential to graduate school success such as program management, conflict resolution, time management, and understanding resources available for acute or chronic mental health challenges. This course also sets the departmental expectations for appropriate professional conduct. This course is required for all Chemistry graduates."
+  }
+
+]

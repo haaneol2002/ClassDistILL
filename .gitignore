@@ -1,0 +1,75 @@
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ================================
+# Environments & Secrets
+# ================================
+.env
+venv/
+env/
+.venv/
+client_secret*.json
+
+# ================================
+# Django
+# ================================
+#db.sqlite3
+staticfiles/
+media/
+
+# Migration cache (safe to regenerate)
+*.log
+
+# ================================
+# macOS / Windows junk
+# ================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ================================
+# IDEs & Editors
+# ================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ================================
+# Tests & temporary files
+# ================================
+pytest_cache/
+.coverage
+htmlcov/
+
+# ================================
+# Jupyter / AI experiments
+# ================================
+.ipynb_checkpoints/
+
+# ================================
+# Node / frontend (if used later)
+# ================================
+node_modules/
+dist/
+build/
+
+*.pyc
+
+# Hugging Face model weights
+model_cache/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.gguf
+
+# Local SQLite database
+db.sqlite3
+data/db.sqlite3
+
