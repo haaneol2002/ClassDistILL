@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<div style="max-width: 420px; margin: 2rem auto;">
+    <h2>Log In</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Log In</button>
+    </form>
+    <p>Need an account? <a href="{% url 'planner:signup' %}">Sign Up</a></p>
+</div>
+{% endblock %}

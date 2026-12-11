@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block title %}Study Tools | ClassCompass{% endblock %}
+
+{% block content %}
+    {% for academic_year in planner.academic_years.all %}
+    <h3>{{ academic_year }}</h3>
+    {% for semester in academic_year.semesters.all %}
+        <h4>{{ semester }}</h4>
+        <a href="{% url 'planner:course_search' semester.id %}">+ Add Course</a>
+        <ul>
+            {% for course in semester.courses.all %}
+                <li>{{ course }} - {{ course.course_name }}</li>
+            {% endfor %}
+        </ul>
+    {% endfor %}
+{% endfor %}
+
+{% endblock %}

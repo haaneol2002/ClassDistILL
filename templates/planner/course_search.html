@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+<div style="max-width: 850px; margin: 2rem auto;">
+    <h2>Add Course to {{ semester }}</h2>
+    <a href="{% url 'planner:planner_board' %}">&larr; Back to Planner</a>
+
+    <form method="get" style="margin: 1rem 0; display: flex; gap: 0.5rem;">
+        <input type="text" name="q" value="{{ query }}"
+               placeholder="Search by code, title, or keyword (e.g., MATH 220, Calculus)..."
+               style="flex: 1; padding: 0.5rem;">
+        <button type="submit">Search</button>
+    </form>
+
+    {% for item in courses %}
+        <div style="border: 1px solid #ddd; border-radius: 6px; padding: 1rem; margin-bottom: 0.75rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <strong>{{ item.name }}</strong>
+                <form method="post">
+                    {% csrf_token %}
+                    <input type="hidden" name="course_major" value="{{ item.course }}">
+                    <input type="hidden" name="course_code" value="{{ item.code }}">
+                    <input type="hidden" name="course_name" value="{{ item.name }}">
+                    <input type="hidden" name="description" value="{{ item.description }}">
+                    <button type="submit">+ Add</button>
+                </form>
+            </div>
+            <p style="margin: 0.5rem 0 0; font-size: 0.9rem; color: #444;">
+                {{ item.description|truncatewords:40 }}
+            </p>
+        </div>
+    {% empty %}
+        <p>No matching courses found in <code>data/courses</code>.</p>
+    {% endfor %}
+</div>
+{% endblock %}

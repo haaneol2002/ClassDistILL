@@ -1,41 +1,8 @@
 from django.db import models
-
-class Course(models.Model):
-
-    TERM_CHOICES = [
-        ("spring", "Spring"),
-        ("summer", "Summer"),
-        ("fall", "Fall"),
-        ("winter", "Winter"),
-    ]
-
-    user = models.ForeignKey(#settings.AUTH_USER_MODEL,
-                             on_delete=models.CASCADE)
-    course_major = models.CharField(max_length=20)
-    course_code = models.CharField(max_length=20)
-    course_name = models.CharField(max_length=150)
-    term = models.CharField(max_length=10, choices=TERM_CHOICES)
-    year = models.PositiveSmallIntegerField()
-    description = models.TextField(blank=True)
-
-    class Meta:
-        ordering = ["course_code"]
-
-        constraints = [
-            models.UniqueConstraint(fields=["user", "course_code", "term", "year"], name="unique_course_per_user_term")
-        ]
-
-    def __str__(self):
-        return f"{self.course_major} {self.course_code}"
-
-
-    # def get_absolute_url(self):
-    #     return reverse("courses:course_detail", kwargs={"pk": self.pk})
-
 from django.contrib.auth.models import User
 
-class StudentProfile(models.Model):
 
+class StudentProfile(models.Model):
     user = models.OneToOneField(
         User,
         on_delete=models.CASCADE,
@@ -51,43 +18,6 @@ class StudentProfile(models.Model):
     def __str__(self):
         return f"{self.user.username} - {self.major} ({self.starting_year})"
 
-
-from django import forms
-from .models import StudentProfile
-
-class StudentProfileForm(forms.ModelForm):
-    class Meta:
-        model = StudentProfile
-        fields = ['major', 'track', 'minors_certificates', 'starting_year', 'preferences']
-        labels = {
-            'major': 'Major',
-            'track': 'Track / Concentration',
-            'minors_certificates': 'Minors / Additional Certificates',
-            'starting_year': 'Starting Year',
-            'preferences': 'Course Preferences',
-        }
-        widgets = {
-            'major': forms.TextInput(attrs={
-                'placeholder': 'e.g., Physics, Chemistry',
-                'class': 'form-control',
-            }),
-            'track': forms.TextInput(attrs={
-                'placeholder': 'e.g., Data Science, Theoretical, Pre-Med (optional)',
-                'class': 'form-control',
-            }),
-            'minors_certificates': forms.TextInput(attrs={
-                'placeholder': 'e.g., Statistics Minor, Computational Science Certificate',
-                'class': 'form-control',
-            }),
-            'starting_year': forms.Select(attrs={
-                'class': 'form-select',
-            }),
-            'preferences': forms.Textarea(attrs={
-                'rows': 4,
-                'placeholder': 'e.g., Interested in machine learning...',
-                'class': 'form-control',
-            }),
-        }
 
 class Planner(models.Model):
     """Top-level 4-year degree planner tied to a student's profile."""
@@ -106,12 +36,10 @@ class Planner(models.Model):
         """Creates 4 academic year sections starting from profile.starting_year,
         each with a Fall semester and a Spring semester."""
         start = self.profile.starting_year
-        valid_start_years = []
 
         for offset in range(4):
             fall_year = start + offset
             spring_year = fall_year + 1
-            valid_start_years.append(fall_year)
 
             academic_year, _ = AcademicYear.objects.get_or_create(
                 planner=self,
@@ -126,7 +54,6 @@ class Planner(models.Model):
                 academic_year.end_year = spring_year
                 academic_year.save()
 
-            # Create Fall semester (e.g., Fall 2026) and Spring semester (e.g., Spring 2027)
             Semester.objects.get_or_create(
                 academic_year=academic_year,
                 term="fall",
@@ -139,3 +66,81 @@ class Planner(models.Model):
             )
 
 
+class AcademicYear(models.Model):
+    """One of the 4 academic year sections (e.g., Year 1: 2026–2027)."""
+    planner = models.ForeignKey(
+        Planner,
+        on_delete=models.CASCADE,
+        related_name='academic_years'
+    )
+    year_number = models.PositiveSmallIntegerField()  # 1, 2, 3, 4
+    start_year = models.PositiveSmallIntegerField()   # e.g., 2026
+    end_year = models.PositiveSmallIntegerField()     # e.g., 2027
+
+    class Meta:
+        ordering = ['year_number']
+        constraints = [
+            models.UniqueConstraint(
+                fields=['planner', 'year_number'],
+                name='unique_academic_year_per_planner'
+            )
+        ]
+
+    def __str__(self):
+        return f"Year {self.year_number} ({self.start_year}-{self.end_year})"
+
+
+class Semester(models.Model):
+    """Fall or Spring semester inside an AcademicYear section."""
+    TERM_CHOICES = [
+        ("fall", "Fall"),
+        ("spring", "Spring"),
+    ]
+
+    academic_year = models.ForeignKey(
+        AcademicYear,
+        on_delete=models.CASCADE,
+        related_name='semesters'
+    )
+    term = models.CharField(max_length=10, choices=TERM_CHOICES)
+    year = models.PositiveSmallIntegerField()
+
+    class Meta:
+        ordering = ['year', 'term']
+        constraints = [
+            models.UniqueConstraint(
+                fields=['academic_year', 'term'],
+                name='unique_term_per_academic_year'
+            )
+        ]
+
+    def __str__(self):
+        return f"{self.get_term_display()} {self.year}"
+
+
+class Course(models.Model):
+    user = models.ForeignKey(User, on_delete=models.CASCADE, related_name="courses")
+    semester = models.ForeignKey(
+        Semester,
+        on_delete=models.CASCADE,
+        related_name="courses",
+        null=True,
+        blank=True,
+    )
+    course_major = models.CharField(max_length=20)
+    course_code = models.CharField(max_length=20)
+    course_name = models.CharField(max_length=150)
+    credit_hours = models.PositiveSmallIntegerField(default=3)
+    description = models.TextField(blank=True)
+
+    class Meta:
+        ordering = ["course_major", "course_code"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["user", "semester", "course_major", "course_code"],
+                name="unique_course_per_user_semester",
+            )
+        ]
+
+    def __str__(self):
+        return f"{self.course_major} {self.course_code}"

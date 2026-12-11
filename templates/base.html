@@ -16,38 +16,44 @@
 
 <header class="cc-header">
     <div class="cc-navbar">
-        <a class="cc-brand" href="{% url 'courses:dashboard' %}">
+        <a class="cc-brand" href="{% url 'planner:home' %}">
             <span class="cc-brand-mark">C</span>
-            <span>Class<span class="cc-brand-accent">Compass</span></span>
+            <span>ClassDist<span class="cc-brand-accent">ILL</span></span>
         </a>
 
         <nav class="cc-nav" aria-label="Main navigation">
             {% if user.is_authenticated %}
-                <a href="{% url 'courses:dashboard' %}">Dashboard</a>
-                <a href="{% url 'courses:course_list' %}">Courses</a>
-                <a href="{% url 'courses:calendar' %}">Calendar</a>
-                <a href="{% url 'courses:reports' %}">Reports</a>
+                <a href="{% url 'planner:planner_board' %}">Make Plan</a>
+                <a href="{% url 'planner:profile_setup' %}">Profile</a>
 
                 <details class="cc-more">
                     <summary>More</summary>
                     <div class="cc-more-menu">
-                        <a href="{% url 'courses:study_tool_list' %}">Study Tools</a>
-                        <a href="{% url 'courses:syllabus_extractor_page' %}">AI Syllabus Extractor</a>
-                        <a href="{% url 'courses:course_search' %}">Search Courses</a>
-                        <a href="{% url 'courses:event_search' %}">Search Events</a>
+                        <a href="{% url 'planner:planner_board' %}">Planner</a>
                     </div>
                 </details>
 
-                <form method="POST" action="{% url 'logout' %}" class="cc-logout-form">
+                <span class="cc-user">Hi, {{ user.username }}</span>
+
+                <form method="post" action="{% url 'planner:logout' %}" class="cc-logout-form">
                     {% csrf_token %}
                     <button type="submit" class="cc-logout">
                         Log out
                     </button>
                 </form>
             {% else %}
-                <a href="{% url 'login' %}">Log in</a>
-                <a href="{% url 'signup' %}" class="cc-signup-link">Sign up</a>
+                <a href="{% url 'planner:home' %}">Home</a>
+                <a href="{% url 'planner:login' %}">Log In</a>
+                <a href="{% url 'planner:signup' %}">Sign Up</a>
             {% endif %}
         </nav>
     </div>
 </header>
+
+<main class="cc-main">
+    {% block content %}{% endblock %}
+</main>
+
+</body>
+</html>
+```[cite: 3]

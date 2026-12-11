@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<div style="max-width: 1100px; margin: 2rem auto;">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+        <h2>{{ profile.major }} 4-Year Plan ({{ profile.starting_year }}–{{ profile.starting_year|add:4 }})</h2>
+        <a href="{% url 'planner:profile_setup' %}">Edit Profile</a>
+    </div>
+
+    {% for academic_year in academic_years %}
+        <section style="margin-top: 2rem; border: 1px solid #bbb; border-radius: 8px; padding: 1.25rem;">
+            <h3 style="margin-top: 0;">{{ academic_year }}</h3>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
+                {% for semester in academic_year.semesters.all %}
+                    <div style="border: 1px solid #ddd; border-radius: 6px; padding: 1rem;">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <h4 style="margin: 0;">{{ semester }}</h4>
+                            <a href="{% url 'planner:course_search' semester.id %}">+ Add Course</a>
+                        </div>
+                        <ul style="margin-top: 0.75rem;">
+                            {% for course in semester.courses.all %}
+                                <li style="display: flex; justify-content: space-between; margin-bottom: 0.35rem;">
+                                    <span><strong>{{ course }}</strong> — {{ course.course_name }}</span>
+                                    <form method="post" action="{% url 'planner:remove_course' course.id %}" style="display: inline;">
+                                        {% csrf_token %}
+                                        <button type="submit" style="color: #b91c1c; background: none; border: none; cursor: pointer;">Remove</button>
+                                    </form>
+                                </li>
+                            {% empty %}
+                                <li style="color: #666;">No courses added yet.</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                {% endfor %}
+            </div>
+        </section>
+    {% endfor %}
+</div>
+{% endblock %}
