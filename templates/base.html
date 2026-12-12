@@ -24,14 +24,9 @@
         <nav class="cc-nav" aria-label="Main navigation">
             {% if user.is_authenticated %}
                 <a href="{% url 'planner:planner_board' %}">Make Plan</a>
+                <a href="{% url 'planner:find_plans' %}">Find Plans</a>
+                <a href="{% url 'planner:my_plans' %}">My Plans</a>
                 <a href="{% url 'planner:profile_setup' %}">Profile</a>
-
-                <details class="cc-more">
-                    <summary>More</summary>
-                    <div class="cc-more-menu">
-                        <a href="{% url 'planner:planner_board' %}">Planner</a>
-                    </div>
-                </details>
 
                 <span class="cc-user">Hi, {{ user.username }}</span>
 
@@ -56,4 +51,3 @@
 
 </body>
 </html>
-```[cite: 3]

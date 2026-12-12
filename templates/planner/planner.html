@@ -1,11 +1,41 @@
 {% extends "base.html" %}
 {% block content %}
 <div style="max-width: 1100px; margin: 2rem auto;">
-    <div style="display: flex; justify-content: space-between; align-items: center;">
-        <h2>{{ profile.major }} 4-Year Plan ({{ profile.starting_year }}–{{ profile.starting_year|add:4 }})</h2>
-        <a href="{% url 'planner:profile_setup' %}">Edit Profile</a>
-    </div>
+    <!-- Top Header: Editable Plan Name + Visibility + Save Plan Button -->
+    <form id="save-plan-form" method="post" action="{% url 'planner:save_planner' planner.id %}" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem;">
+        {% csrf_token %}
+        <div style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+            <input
+                type="text"
+                name="name"
+                value="{{ planner.name }}"
+                aria-label="Plan Name"
+                style="font-size: 1.5rem; font-weight: 700; margin: 0; min-width: 340px;"
+            >
+            <label style="display: flex; align-items: center; gap: 0.4rem; margin: 0; cursor: pointer;">
+                <input type="checkbox" name="is_public" {% if planner.is_public %}checked{% endif %} style="margin: 0;">
+                <span>Public (visible to other students)</span>
+            </label>
+        </div>
 
+        <div style="display: flex; align-items: center; gap: 1rem;">
+            <a href="{% url 'planner:profile_setup' %}">Edit Profile</a>
+            <button type="submit" class="button-primary" style="margin: 0;">Save Plan</button>
+        </div>
+    </form>
+
+    <!-- AI Course Recommendations (FAISS + 3-Stage Qwen RAG) -->
+    <section id="qwen-rec-box" style="margin-bottom: 2rem; padding: 1.25rem; border: 1px solid #93c5fd; background: #eff6ff; border-radius: 8px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
+            <h3 style="margin: 0; font-size: 1.25rem;">AI Course Recommendations</h3>
+            <span id="qwen-rec-status" style="font-size: 0.9rem; color: #1d4ed8; font-weight: 600;">
+                Analyzing your profile and current plan...
+            </span>
+        </div>
+        <div id="qwen-rec-list" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin-top: 1rem;"></div>
+    </section>
+
+    <!-- 4-Year Semester Grid -->
     {% for academic_year in academic_years %}
         <section style="margin-top: 2rem; border: 1px solid #bbb; border-radius: 8px; padding: 1.25rem;">
             <h3 style="margin-top: 0;">{{ academic_year }}</h3>
@@ -34,5 +64,80 @@
             </div>
         </section>
     {% endfor %}
+
+    <!-- Bottom Save Plan Action -->
+    <div style="margin-top: 2rem; display: flex; justify-content: flex-end; gap: 1rem;">
+        <a class="button" href="{% url 'planner:my_plans' %}" style="margin: 0;">My Plans</a>
+        <button type="submit" form="save-plan-form" class="button-primary" style="margin: 0;">Save Plan</button>
+    </div>
 </div>
+
+<!-- Semester options & CSRF token for one-click adding from AI recommendations -->
+<template id="semester-options-template">
+    {% for ay in academic_years %}
+        {% for sem in ay.semesters.all %}
+            <option value="{{ sem.id }}">{{ sem }}</option>
+        {% endfor %}
+    {% endfor %}
+</template>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const statusEl = document.getElementById("qwen-rec-status");
+    const listEl = document.getElementById("qwen-rec-list");
+    const csrfToken = document.querySelector("#save-plan-form input[name='csrfmiddlewaretoken']").value;
+    const semesterOptionsHTML = document.getElementById("semester-options-template").innerHTML;
+
+    function escapeHtml(str) {
+        const div = document.createElement("div");
+        div.textContent = str || "";
+        return div.innerHTML;
+    }
+
+    fetch("{% url 'planner:planner_recommendations' planner.id %}")
+        .then(res => res.json())
+        .then(data => {
+            const recs = data.recommendations || [];
+            if (!recs.length) {
+                statusEl.textContent = "No additional recommendations found.";
+                return;
+            }
+            statusEl.textContent = `Top ${recs.length} picks for {{ profile.major|escapejs }}`;
+            listEl.innerHTML = recs.map((rec, idx) => `
+                <div style="background: #fff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 1rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem;">
+                    <div>
+                        <strong>${escapeHtml(rec.name)}</strong>
+                        ${rec.suggested_semester ? `<div style="font-size: 0.85rem; color: #15803d; font-weight: 600; margin: 0.25rem 0;">Suggested: ${escapeHtml(rec.suggested_semester)}</div>` : ""}
+                        <p style="font-size: 0.9rem; color: #334155; margin: 0.4rem 0 0 0;">${escapeHtml(rec.reason)}</p>
+                    </div>
+                    <form method="post" action="/planner/semester/${rec.suggested_semester_id}/add/" id="rec-add-form-${idx}" style="display: flex; gap: 0.4rem; align-items: center; margin: 0;">
+                        <input type="hidden" name="csrfmiddlewaretoken" value="${csrfToken}">
+                        <input type="hidden" name="course_major" value="${escapeHtml(rec.course)}">
+                        <input type="hidden" name="course_code" value="${escapeHtml(rec.code)}">
+                        <input type="hidden" name="course_name" value="${escapeHtml(rec.name)}">
+                        <input type="hidden" name="description" value="${escapeHtml(rec.description)}">
+                        <select
+                            aria-label="Target semester"
+                            onchange="document.getElementById('rec-add-form-${idx}').action = '/planner/semester/' + this.value + '/add/';"
+                            style="margin: 0; padding: 0.25rem 0.4rem; height: 32px; font-size: 0.85rem; flex: 1;"
+                        >
+                            ${semesterOptionsHTML}
+                        </select>
+                        <button type="submit" class="button-primary" style="margin: 0; padding: 0 0.75rem; height: 32px; line-height: 32px; font-size: 0.8rem;">+ Add</button>
+                    </form>
+                </div>
+            `).join("");
+
+            recs.forEach((rec, idx) => {
+                const selectEl = document.querySelector(`#rec-add-form-${idx} select`);
+                if (selectEl && rec.suggested_semester_id) {
+                    selectEl.value = String(rec.suggested_semester_id);
+                }
+            });
+        })
+        .catch(() => {
+            statusEl.textContent = "Could not load recommendations right now.";
+        });
+});
+</script>
 {% endblock %}

@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Find Plans — ClassDistILL{% endblock %}
+
+{% block content %}
+<div style="max-width: 900px; margin: 2rem auto;">
+    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem;">
+        <div>
+            <h2 style="margin-bottom: 0.25rem;">Find Public Plans</h2>
+            <p style="color: #555; margin: 0;">Explore 4-year plans shared by other students.</p>
+        </div>
+
+        <form method="get" action="{% url 'planner:find_plans' %}" style="display: flex; gap: 0.5rem; margin: 0;">
+            <input
+                type="text"
+                name="q"
+                value="{{ query }}"
+                placeholder="Search by major, track, plan name, or user..."
+                style="min-width: 280px; margin: 0;"
+            >
+            <button type="submit" class="button-primary" style="margin: 0;">Search</button>
+            {% if query %}
+                <a class="button" href="{% url 'planner:find_plans' %}" style="margin: 0;">Clear</a>
+            {% endif %}
+        </form>
+    </div>
+
+    {% if public_planners %}
+        <div style="display: flex; flex-direction: column; gap: 1rem;">
+            {% for plan in public_planners %}
+                <div style="border: 1px solid #ccc; border-radius: 8px; padding: 1.25rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                    <div>
+                        <h4 style="margin: 0 0 0.25rem 0;">{{ plan.name }}</h4>
+                        <p style="margin: 0 0 0.25rem 0; color: #333;">
+                            By <strong>{{ plan.profile.user.username }}</strong> •
+                            {{ plan.profile.major }}{% if plan.profile.track %} ({{ plan.profile.track }}){% endif %} •
+                            {{ plan.profile.starting_year }}–{{ plan.profile.starting_year|add:4 }}
+                        </p>
+                        <small style="color: #666;">Updated {{ plan.updated_at|date:"M j, Y" }}</small>
+                    </div>
+
+                    <a class="button button-primary" href="{% url 'planner:public_plan_detail' plan.id %}" style="margin: 0;">View Plan</a>
+                </div>
+            {% endfor %}
+        </div>
+    {% else %}
+        <div style="border: 1px dashed #bbb; border-radius: 8px; padding: 2rem; text-align: center;">
+            <p style="margin: 0; color: #555;">
+                {% if query %}
+                    No public plans matched "{{ query }}".
+                {% else %}
+                    No public plans have been shared by other users yet.
+                {% endif %}
+            </p>
+        </div>
+    {% endif %}
+</div>
+{% endblock %}

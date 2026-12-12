@@ -1,7 +1,6 @@
 from datetime import date
 from django import forms
-from .models import StudentProfile
-
+from .models import StudentProfile, Planner
 CURRENT_YEAR = date.today().year
 YEAR_CHOICES = [(year, str(year)) for year in range(CURRENT_YEAR - 4, CURRENT_YEAR + 6)]
 
@@ -48,6 +47,18 @@ class StudentProfileForm(forms.ModelForm):
             'preferences': forms.Textarea(attrs={
                 'rows': 4,
                 'placeholder': 'e.g., Interested in machine learning... (optional)',
+                'class': 'form-control',
+            }),
+        }
+
+class PlannerForm(forms.ModelForm):
+    class Meta:
+        model = Planner
+        fields = ['name']
+        labels = {'name': 'Plan Name'}
+        widgets = {
+            'name': forms.TextInput(attrs={
+                'placeholder': 'e.g., Physics Pre-Med Track (2026–2030)',
                 'class': 'form-control',
             }),
         }

@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}{{ planner.name }} — ClassDistILL{% endblock %}
+
+{% block content %}
+<div style="max-width: 1100px; margin: 2rem auto;">
+    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem;">
+        <div>
+            <h2 style="margin-bottom: 0.25rem;">{{ planner.name }}</h2>
+            <p style="color: #555; margin: 0;">
+                Created by <strong>{{ planner.profile.user.username }}</strong> •
+                {{ planner.profile.major }}{% if planner.profile.track %} ({{ planner.profile.track }}){% endif %}
+            </p>
+        </div>
+
+        <a class="button" href="{% url 'planner:find_plans' %}" style="margin: 0;">&larr; Back to Find Plans</a>
+    </div>
+
+    {% for academic_year in academic_years %}
+        <section style="margin-top: 2rem; border: 1px solid #bbb; border-radius: 8px; padding: 1.25rem;">
+            <h3 style="margin-top: 0;">{{ academic_year }}</h3>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
+                {% for semester in academic_year.semesters.all %}
+                    <div style="border: 1px solid #ddd; border-radius: 6px; padding: 1rem;">
+                        <h4 style="margin: 0;">{{ semester }}</h4>
+                        <ul style="margin-top: 0.75rem;">
+                            {% for course in semester.courses.all %}
+                                <li style="margin-bottom: 0.35rem;">
+                                    <strong>{{ course }}</strong> — {{ course.course_name }}
+                                </li>
+                            {% empty %}
+                                <li style="color: #666;">No courses listed.</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                {% endfor %}
+            </div>
+        </section>
+    {% endfor %}
+</div>
+{% endblock %}

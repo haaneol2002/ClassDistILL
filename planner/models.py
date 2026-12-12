@@ -20,17 +20,28 @@ class StudentProfile(models.Model):
 
 
 class Planner(models.Model):
-    """Top-level 4-year degree planner tied to a student's profile."""
-    profile = models.OneToOneField(
+    """A saved 4-year degree planner tied to a student's profile."""
+    profile = models.ForeignKey(
         StudentProfile,
         on_delete=models.CASCADE,
-        related_name='planner'
+        related_name='planners'
     )
+    name = models.CharField(max_length=150, blank=True)
+    is_public = models.BooleanField(default=False)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 
+    class Meta:
+        ordering = ['-updated_at']
+
+    def save(self, *args, **kwargs):
+        if not self.name:
+            end_year = self.profile.starting_year + 4
+            self.name = f"{self.profile.major} 4-Year Plan ({self.profile.starting_year}–{end_year})"
+        super().save(*args, **kwargs)
+
     def __str__(self):
-        return f"Planner for {self.profile.user.username} ({self.profile.starting_year}–{self.profile.starting_year + 4})"
+        return self.name
 
     def build_academic_years(self):
         """Creates 4 academic year sections starting from profile.starting_year,
