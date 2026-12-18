@@ -1,5 +1,7 @@
 import json
+import os
 import re
+import time
 from pathlib import Path
 
 import faiss
@@ -9,22 +11,43 @@ from django.conf import settings
 from sentence_transformers import CrossEncoder, SentenceTransformer
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
+
+def _get_rss_mb():
+    try:
+        import psutil
+        return psutil.Process(os.getpid()).memory_info().rss / (1024 ** 2)
+    except ImportError:
+        return None
+
+
 EMBED_MODEL_NAME = "Qwen/Qwen3-Embedding-0.6B"
 RERANK_MODEL_NAME = "Qwen/Qwen3-Reranker-0.6B"
 GEN_MODEL_NAME = "Qwen/Qwen3.5-4B"
+
+DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
+DTYPE = torch.float16 if DEVICE == "cuda" else torch.float32
+
+# Set to True if you want Qwen3.5-4B to run on CPU (slower: ~20-45s per click).
+# When False on CPU, Stage 1 (FAISS + Prereq Gating) + Stage 2 (Reranker) run in ~1-2s.
+RUN_LLM_ON_CPU = False
 
 _embed_model = None
 _rerank_model = None
 _gen_tokenizer = None
 _gen_model = None
 _catalog_cache = None
+_catalog_codes_cache = None
 _faiss_index_cache = None
 
 
 def _get_embed_model():
     global _embed_model
     if _embed_model is None:
-        _embed_model = SentenceTransformer(EMBED_MODEL_NAME)
+        _embed_model = SentenceTransformer(
+            EMBED_MODEL_NAME,
+            device=DEVICE,
+            model_kwargs={"dtype": DTYPE},
+        )
     return _embed_model
 
 
@@ -33,6 +56,8 @@ def _get_rerank_model():
     if _rerank_model is None:
         _rerank_model = CrossEncoder(
             RERANK_MODEL_NAME,
+            device=DEVICE,
+            model_kwargs={"dtype": DTYPE},
             prompts={
                 "course_rec": (
                     "Judge whether this university course is a strong next academic fit "
@@ -50,16 +75,23 @@ def _get_gen_model():
         _gen_tokenizer = AutoTokenizer.from_pretrained(GEN_MODEL_NAME)
         _gen_model = AutoModelForCausalLM.from_pretrained(
             GEN_MODEL_NAME,
-            torch_dtype="auto",
-            device_map="auto",
+            dtype=DTYPE,
+            device_map="auto" if DEVICE == "cuda" else None,
         )
+        if DEVICE == "cpu":
+            _gen_model = _gen_model.to("cpu")
+        _gen_model.eval()
     return _gen_tokenizer, _gen_model
 
 
 def _load_catalog_and_faiss_index():
-    global _catalog_cache, _faiss_index_cache
-    if _catalog_cache is not None and _faiss_index_cache is not None:
-        return _catalog_cache, _faiss_index_cache
+    global _catalog_cache, _catalog_codes_cache, _faiss_index_cache
+    if (
+        _catalog_cache is not None
+        and _catalog_codes_cache is not None
+        and _faiss_index_cache is not None
+    ):
+        return _catalog_cache, _catalog_codes_cache, _faiss_index_cache
 
     data_dir = Path(settings.BASE_DIR) / "data"
     catalog = []
@@ -70,12 +102,18 @@ def _load_catalog_and_faiss_index():
                 catalog = json.load(f)
             break
 
+    all_codes = {
+        f"{str(c.get('course', '')).upper()} {c.get('code', '')}" for c in catalog
+    }
+
     index_path = data_dir / "qwen3_catalog.index"
     if index_path.exists():
         index = faiss.read_index(str(index_path))
         if index.ntotal == len(catalog):
-            _catalog_cache, _faiss_index_cache = catalog, index
-            return catalog, index
+            _catalog_cache = catalog
+            _catalog_codes_cache = all_codes
+            _faiss_index_cache = index
+            return catalog, all_codes, index
 
     embed_model = _get_embed_model()
     passages = [
@@ -94,8 +132,10 @@ def _load_catalog_and_faiss_index():
     index.add(embeddings)
     faiss.write_index(index, str(index_path))
 
-    _catalog_cache, _faiss_index_cache = catalog, index
-    return catalog, index
+    _catalog_cache = catalog
+    _catalog_codes_cache = all_codes
+    _faiss_index_cache = index
+    return catalog, all_codes, index
 
 
 def _extract_excluded_codes(description: str) -> set[str]:
@@ -105,32 +145,71 @@ def _extract_excluded_codes(description: str) -> set[str]:
     return set(re.findall(r"\b(?:MATH|PHYS|CHEM)\s+\d{3}\b", match.group(0)))
 
 
-def recommend_courses(profile, planner, top_k: int = 4):
+def _has_unmet_strict_prereqs(
+    description: str, taken_codes: set[str], all_catalog_codes: set[str]
+) -> bool:
+    """Deterministic Stage 1 prerequisite gate for mandatory in-catalog courses."""
+    match = re.search(r"Prerequisite:\s*([^.]+)\.", description, flags=re.IGNORECASE)
+    if not match:
+        return False
+    prereq_text = match.group(1)
+    for clause in prereq_text.split(";"):
+        clause_lower = clause.lower()
+        if " or " in clause_lower or "concurrent" in clause_lower or "consent" in clause_lower:
+            continue
+        required = set(re.findall(r"\b(?:MATH|PHYS|CHEM)\s+\d{3}\b", clause))
+        in_catalog_required = required & all_catalog_codes
+        if in_catalog_required and not in_catalog_required.issubset(taken_codes):
+            return True
+    return False
+
+
+def _pick_open_semester(ordered_semesters: list[dict], fallback_id: int | None):
+    """Assigns the earliest semester with fewer than 5 courses for fast CPU fallback."""
+    for sem in ordered_semesters:
+        if sem["count"] < 5:
+            sem["count"] += 1
+            return sem["label"], sem["id"]
+    if ordered_semesters:
+        return ordered_semesters[0]["label"], ordered_semesters[0]["id"]
+    return "", fallback_id
+
+
+def recommend_courses(profile, planner, top_k: int = 4, enforce_strict_prereqs: bool = True):
     """
-    3-Stage All-Qwen RAG Pipeline with FAISS:
-      1. Retrieve top 20 candidates via Qwen/Qwen3-Embedding-0.6B + FAISS IndexFlatIP
-      2. Rerank down to top 8 via Qwen/Qwen3-Reranker-0.6B
-      3. Filter prerequisites & generate explanations via Qwen/Qwen3.5-4B
+    3-Stage All-Qwen RAG Pipeline with FAISS & Deterministic Prerequisite Gating:
+      1. Retrieve top 20 eligible candidates via Qwen3-Embedding-0.6B + FAISS IndexFlatIP
+      2. Rerank down to top 8 via Qwen3-Reranker-0.6B (batched)
+      3. Schedule & explain via Qwen3.5-4B (or fast reranker scheduling on CPU)
     """
-    catalog, index = _load_catalog_and_faiss_index()
+    t_start = time.perf_counter()
+    ram_start = _get_rss_mb()
+
+    catalog, all_catalog_codes, index = _load_catalog_and_faiss_index()
     if not catalog or index.ntotal == 0:
         return []
+    t_catalog = time.perf_counter() - t_start
 
-    # Collect current plan context & map semester labels to IDs
     plan_summary = []
     taken_codes = set()
     semester_lookup = {}
+    ordered_semesters = []
     default_semester_id = None
 
     for ay in planner.academic_years.prefetch_related("semesters__courses").all():
         for sem in ay.semesters.all():
-            sem_label = str(sem)  # e.g., "Fall 2026"
+            sem_label = str(sem)
             semester_lookup[sem_label.lower()] = sem.id
             if default_semester_id is None:
                 default_semester_id = sem.id
 
             sem_courses = [f"{c.course_major.upper()} {c.course_code}" for c in sem.courses.all()]
             taken_codes.update(sem_courses)
+            ordered_semesters.append({
+                "id": sem.id,
+                "label": sem_label,
+                "count": len(sem_courses),
+            })
             plan_summary.append(f"{sem_label}: {', '.join(sem_courses) if sem_courses else 'Empty'}")
 
     student_query = (
@@ -141,7 +220,8 @@ def recommend_courses(profile, planner, top_k: int = 4):
         f"Courses already scheduled in plan: {', '.join(sorted(taken_codes)) or 'None'}."
     )
 
-    # --- STAGE 1: Dense Retrieval via FAISS (Qwen3-Embedding-0.6B) ---
+    # --- STAGE 1: Dense Retrieval + Deterministic Filtering ---
+    t1 = time.perf_counter()
     embed_model = _get_embed_model()
     query_vec = embed_model.encode(
         [student_query],
@@ -151,7 +231,7 @@ def recommend_courses(profile, planner, top_k: int = 4):
     )
     query_vec = np.ascontiguousarray(query_vec, dtype="float32")
 
-    search_k = min(60, index.ntotal)
+    search_k = min(80, index.ntotal)
     _, indices = index.search(query_vec, search_k)
 
     stage1_candidates = []
@@ -170,6 +250,8 @@ def recommend_courses(profile, planner, top_k: int = 4):
             continue
         if _extract_excluded_codes(desc) & taken_codes:
             continue
+        if enforce_strict_prereqs and _has_unmet_strict_prereqs(desc, taken_codes, all_catalog_codes):
+            continue
 
         stage1_candidates.append({
             "course": major,
@@ -181,20 +263,53 @@ def recommend_courses(profile, planner, top_k: int = 4):
         })
         if len(stage1_candidates) >= 20:
             break
+    t_stage1 = time.perf_counter() - t1
 
     if not stage1_candidates:
         return []
 
-    # --- STAGE 2: Cross-Encoder Reranking (Qwen3-Reranker-0.6B) ---
+    # --- STAGE 2: Batched Cross-Encoder Reranking ---
+    t2 = time.perf_counter()
     reranker = _get_rerank_model()
     pairs = [(student_query, c["passage"]) for c in stage1_candidates]
-    rerank_scores = reranker.predict(pairs, show_progress_bar=False)
+    rerank_scores = reranker.predict(pairs, batch_size=20, show_progress_bar=False)
 
     reranked_order = np.argsort(rerank_scores)[::-1]
     top_reranked = [stage1_candidates[i] for i in reranked_order[:8]]
     candidate_lookup = {c["full_code"]: c for c in top_reranked}
+    t_stage2 = time.perf_counter() - t2
 
-    # --- STAGE 3: Prerequisite Reasoning & Generation (Qwen3.5-4B) ---
+    # Fast path for local CPU execution (skips 4B autoregressive decoding)
+    if DEVICE == "cpu" and not RUN_LLM_ON_CPU:
+        fast_results = []
+        for base in top_reranked[:top_k]:
+            sug_sem, sem_id = _pick_open_semester(ordered_semesters, default_semester_id)
+            fast_results.append({
+                "course": base["course"],
+                "code": base["code"],
+                "name": base["name"],
+                "description": base["description"],
+                "suggested_semester": sug_sem,
+                "suggested_semester_id": sem_id,
+                "reason": f"Matches your {profile.major} profile and satisfies all strict prerequisites.",
+            })
+
+        t_total = time.perf_counter() - t_start
+        ram_end = _get_rss_mb()
+        ram_str = (
+            f" | ram={ram_start:.1f}->{ram_end:.1f} MB"
+            if ram_start is not None and ram_end is not None
+            else ""
+        )
+        print(
+            f"\n[AI RUN - CPU Stage 1+2] total={t_total:.2f}s | "
+            f"catalog={t_catalog:.2f}s | stage1={t_stage1:.2f}s | stage2={t_stage2:.2f}s | "
+            f"courses={len(catalog)} | candidates={len(stage1_candidates)}{ram_str}\n"
+        )
+        return fast_results
+
+    # --- STAGE 3: Qwen3.5-4B Prerequisite Reasoning & Generation ---
+    t3 = time.perf_counter()
     context_block = "\n".join(f"- {c['passage']}" for c in top_reranked)
     valid_semesters = ", ".join(semester_lookup.keys())
     prompt = (
@@ -223,17 +338,32 @@ def recommend_courses(profile, planner, top_k: int = 4):
     )
     inputs = tokenizer([text], return_tensors="pt").to(gen_model.device)
 
-    with torch.no_grad():
+    with torch.inference_mode():
         generated_ids = gen_model.generate(
             **inputs,
-            max_new_tokens=512,
-            temperature=0.7,
-            top_p=0.8,
-            top_k=20,
+            max_new_tokens=220,
+            do_sample=False,
         )
 
     output_ids = generated_ids[0][len(inputs.input_ids[0]):]
     raw_output = tokenizer.decode(output_ids, skip_special_tokens=True).strip()
+
+    t_stage3 = time.perf_counter() - t3
+    t_total = time.perf_counter() - t_start
+    in_tok = int(inputs.input_ids.shape[1])
+    out_tok = int(output_ids.shape[0])
+    ram_end = _get_rss_mb()
+    ram_str = (
+        f" | ram={ram_start:.1f}->{ram_end:.1f} MB"
+        if ram_start is not None and ram_end is not None
+        else ""
+    )
+    print(
+        f"\n[AI RUN - Full 3-Stage] total={t_total:.2f}s | "
+        f"catalog={t_catalog:.2f}s | stage1={t_stage1:.2f}s | stage2={t_stage2:.2f}s | "
+        f"stage3={t_stage3:.2f}s | tokens={in_tok} in / {out_tok} out | "
+        f"courses={len(catalog)} | candidates={len(stage1_candidates)}{ram_str}\n"
+    )
 
     results = []
     try:
@@ -256,13 +386,14 @@ def recommend_courses(profile, planner, top_k: int = 4):
                 })
     except (json.JSONDecodeError, AttributeError):
         for base in top_reranked[:top_k]:
+            sug_sem, sem_id = _pick_open_semester(ordered_semesters, default_semester_id)
             results.append({
                 "course": base["course"],
                 "code": base["code"],
                 "name": base["name"],
                 "description": base["description"],
-                "suggested_semester": "",
-                "suggested_semester_id": default_semester_id,
+                "suggested_semester": sug_sem,
+                "suggested_semester_id": sem_id,
                 "reason": "Top semantic match for your major, preferences, and current plan.",
             })
 

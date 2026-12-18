@@ -1,18 +1,26 @@
 import json
+import logging
 from pathlib import Path
 
 from django.conf import settings
 from django.contrib.auth import login
 from django.contrib.auth.decorators import login_required
 from django.contrib.auth.forms import UserCreationForm
+from django.core.cache import cache
 from django.db.models import Q
 from django.http import JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
+from django.utils.http import url_has_allowed_host_and_scheme
 from django.views.decorators.http import require_POST
 
-from .models import StudentProfile, Planner, AcademicYear, Semester, Course
-from .forms import StudentProfileForm, PlannerForm
 from .ai_model import recommend_courses
+from .forms import PlannerForm, StudentProfileForm
+from .models import AcademicYear, Course, Planner, Semester, StudentProfile
+
+logger = logging.getLogger(__name__)
+
+RECOMMEND_RATE_LIMIT = 5       # max requests
+RECOMMEND_RATE_WINDOW = 60     # per N seconds
 
 
 def _load_catalog():
@@ -28,6 +36,19 @@ def _load_catalog():
     return []
 
 
+def _is_rate_limited(user_id: int, scope: str = "recs") -> bool:
+    """Simple per-user fixed-window rate limiter using Django's cache."""
+    key = f"rl:{scope}:{user_id}"
+    count = cache.get(key)
+    if count is None:
+        cache.set(key, 1, timeout=RECOMMEND_RATE_WINDOW)
+        return False
+    if count >= RECOMMEND_RATE_LIMIT:
+        return True
+    cache.incr(key)
+    return False
+
+
 def home(request):
     profile = None
     planners = []
@@ -39,10 +60,7 @@ def home(request):
     return render(
         request,
         "planner/home.html",
-        {
-            "profile": profile,
-            "planners": planners,
-        },
+        {"profile": profile, "planners": planners},
     )
 
 
@@ -98,16 +116,13 @@ def my_plans(request):
     return render(
         request,
         "planner/my_plans.html",
-        {
-            "profile": profile,
-            "planners": planners,
-        },
+        {"profile": profile, "planners": planners},
     )
 
 
 @login_required
 def find_plans(request):
-    query = request.GET.get("q", "").strip()
+    query = request.GET.get("q", "").strip()[:100]
     public_planners = (
         Planner.objects.filter(is_public=True)
         .exclude(profile__user=request.user)
@@ -125,10 +140,7 @@ def find_plans(request):
     return render(
         request,
         "planner/find_plans.html",
-        {
-            "public_planners": public_planners,
-            "query": query,
-        },
+        {"public_planners": public_planners, "query": query},
     )
 
 
@@ -146,10 +158,7 @@ def public_plan_detail(request, planner_id):
     return render(
         request,
         "planner/public_plan_detail.html",
-        {
-            "planner": planner,
-            "academic_years": academic_years,
-        },
+        {"planner": planner, "academic_years": academic_years},
     )
 
 
@@ -175,27 +184,46 @@ def planner_board(request, planner_id=None):
     return render(
         request,
         "planner/planner.html",
-        {
-            "profile": profile,
-            "planner": planner,
-            "academic_years": academic_years,
-        },
+        {"profile": profile, "planner": planner, "academic_years": academic_years},
     )
 
 
 @login_required
+@require_POST
 def planner_recommendations(request, planner_id):
+    if _is_rate_limited(request.user.id, scope="recs"):
+        return JsonResponse(
+            {"error": "Too many recommendation requests. Please wait a minute and try again."},
+            status=429,
+        )
+
     profile = get_object_or_404(StudentProfile, user=request.user)
     planner = get_object_or_404(Planner, id=planner_id, profile=profile)
-    recs = recommend_courses(profile, planner, top_k=4)
-    return JsonResponse({"recommendations": recs})
+
+    try:
+        recs = recommend_courses(profile, planner, top_k=4)
+    except Exception:
+        logger.exception("Recommendation pipeline failed for planner_id=%s", planner_id)
+        return JsonResponse(
+            {"error": "Unable to generate recommendations right now. Please try again later."},
+            status=500,
+        )
+
+    return JsonResponse({
+        "recommendations": recs,
+        "disclaimer": (
+            "Recommendations are advisory only. Always verify prerequisites and degree "
+            "requirements with the official course catalog and your academic advisor."
+        ),
+    })
 
 
 @login_required
 @require_POST
 def create_planner(request):
     profile = get_object_or_404(StudentProfile, user=request.user)
-    custom_name = request.POST.get("name", "").strip()
+    form = PlannerForm(request.POST)
+    custom_name = form.cleaned_data["name"] if form.is_valid() else ""
     is_public = request.POST.get("is_public") == "on"
     new_planner = Planner.objects.create(
         profile=profile,
@@ -210,11 +238,13 @@ def create_planner(request):
 @require_POST
 def save_planner(request, planner_id):
     planner = get_object_or_404(Planner, id=planner_id, profile__user=request.user)
-    custom_name = request.POST.get("name", "").strip()
-    if custom_name:
-        planner.name = custom_name
-    planner.is_public = request.POST.get("is_public") == "on"
-    planner.save()
+    form = PlannerForm(request.POST, instance=planner)
+    if form.is_valid():
+        updated = form.save(commit=False)
+        if not updated.name:
+            updated.name = planner.name
+        updated.is_public = request.POST.get("is_public") == "on"
+        updated.save()
     return redirect("planner:my_plans")
 
 
@@ -224,9 +254,7 @@ def rename_planner(request, planner_id):
     planner = get_object_or_404(Planner, id=planner_id, profile__user=request.user)
     form = PlannerForm(request.POST, instance=planner)
     if form.is_valid():
-        updated = form.save(commit=False)
-        updated.name = request.POST.get("name", "").strip()
-        updated.save()
+        form.save()
     return redirect("planner:planner_detail", planner_id=planner.id)
 
 
@@ -236,8 +264,15 @@ def toggle_plan_visibility(request, planner_id):
     planner = get_object_or_404(Planner, id=planner_id, profile__user=request.user)
     planner.is_public = not planner.is_public
     planner.save(update_fields=["is_public"])
-    next_url = request.POST.get("next") or "planner:my_plans"
-    return redirect(next_url)
+
+    next_url = request.POST.get("next", "")
+    if next_url and url_has_allowed_host_and_scheme(
+        url=next_url,
+        allowed_hosts={request.get_host()},
+        require_https=request.is_secure(),
+    ):
+        return redirect(next_url)
+    return redirect("planner:my_plans")
 
 
 @login_required
@@ -256,28 +291,39 @@ def course_search(request, semester_id):
         academic_year__planner__profile__user=request.user,
     )
     active_planner = semester.academic_year.planner
+    catalog = _load_catalog()
 
     if request.method == "POST":
-        course_major = request.POST.get("course_major", "").strip()
+        course_major = request.POST.get("course_major", "").strip().upper()
         course_code = request.POST.get("course_code", "").strip()
-        course_name = request.POST.get("course_name", "").strip()
-        description = request.POST.get("description", "").strip()
 
-        Course.objects.get_or_create(
-            user=request.user,
-            semester=semester,
-            course_major=course_major,
-            course_code=course_code,
-            defaults={
-                "course_name": course_name,
-                "description": description,
-            },
+        # Verify submitted course exists in the master catalog JSON
+        matched = next(
+            (
+                c
+                for c in catalog
+                if str(c.get("course", "")).upper() == course_major
+                and str(c.get("code", "")).strip() == course_code
+            ),
+            None,
         )
-        active_planner.save(update_fields=["updated_at"])
+        if matched is not None:
+            Course.objects.get_or_create(
+                user=request.user,
+                semester=semester,
+                course_major=str(matched.get("course", "")).upper(),
+                course_code=str(matched.get("code", "")).strip(),
+                defaults={
+                    "course_name": str(matched.get("name", ""))[:150],
+                    "description": str(matched.get("description", "")),
+                },
+            )
+            active_planner.save(update_fields=["updated_at"])
+
         return redirect("planner:planner_detail", planner_id=active_planner.id)
 
-    query = request.GET.get("q", "").strip().lower()
-    catalog = _load_catalog()
+    raw_query = request.GET.get("q", "").strip()[:100]
+    query = raw_query.lower()
 
     if query:
         filtered = [
@@ -296,18 +342,18 @@ def course_search(request, semester_id):
         {
             "semester": semester,
             "planner": active_planner,
-            "query": request.GET.get("q", ""),
+            "query": raw_query,
             "courses": filtered[:60],
         },
     )
 
 
 @login_required
+@require_POST
 def remove_course(request, course_id):
-    if request.method == "POST":
-        course = get_object_or_404(Course, id=course_id, user=request.user)
-        planner_id = course.semester.academic_year.planner.id if course.semester else None
-        course.delete()
-        if planner_id:
-            return redirect("planner:planner_detail", planner_id=planner_id)
+    course = get_object_or_404(Course, id=course_id, user=request.user)
+    planner_id = course.semester.academic_year.planner.id if course.semester else None
+    course.delete()
+    if planner_id:
+        return redirect("planner:planner_detail", planner_id=planner_id)
     return redirect("planner:planner_board")

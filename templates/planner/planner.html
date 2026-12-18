@@ -24,13 +24,18 @@
         </div>
     </form>
 
-    <!-- AI Course Recommendations (FAISS + 3-Stage Qwen RAG) -->
+    <!-- AI Course Recommendations (On-Demand Button Trigger) -->
     <section id="qwen-rec-box" style="margin-bottom: 2rem; padding: 1.25rem; border: 1px solid #93c5fd; background: #eff6ff; border-radius: 8px;">
-        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
-            <h3 style="margin: 0; font-size: 1.25rem;">AI Course Recommendations</h3>
-            <span id="qwen-rec-status" style="font-size: 0.9rem; color: #1d4ed8; font-weight: 600;">
-                Analyzing your profile and current plan...
-            </span>
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem;">
+            <div>
+                <h3 style="margin: 0; font-size: 1.25rem;">AI Course Recommendations</h3>
+                <span id="qwen-rec-status" style="display: block; margin-top: 0.25rem; font-size: 0.9rem; color: #1d4ed8; font-weight: 600;">
+                    Click "AI Recommendations" to generate course picks for your current plan.
+                </span>
+            </div>
+            <button id="btn-ai-recommendations" type="button" class="button-primary" style="margin: 0;">
+                AI Recommendations
+            </button>
         </div>
         <div id="qwen-rec-list" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin-top: 1rem;"></div>
     </section>
@@ -83,10 +88,12 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
+    const recBtn = document.getElementById("btn-ai-recommendations");
     const statusEl = document.getElementById("qwen-rec-status");
     const listEl = document.getElementById("qwen-rec-list");
     const csrfToken = document.querySelector("#save-plan-form input[name='csrfmiddlewaretoken']").value;
     const semesterOptionsHTML = document.getElementById("semester-options-template").innerHTML;
+    let isFetching = false;
 
     function escapeHtml(str) {
         const div = document.createElement("div");
@@ -94,14 +101,32 @@ document.addEventListener("DOMContentLoaded", function () {
         return div.innerHTML;
     }
 
-    fetch("{% url 'planner:planner_recommendations' planner.id %}")
-        .then(res => res.json())
-        .then(data => {
+    recBtn.addEventListener("click", async function () {
+        if (isFetching) return;
+        isFetching = true;
+        recBtn.disabled = true;
+        recBtn.textContent = "Generating...";
+        statusEl.textContent = "Analyzing your profile and current plan...";
+        listEl.innerHTML = "";
+
+        try {
+            const res = await fetch("{% url 'planner:planner_recommendations' planner.id %}", {
+                method: "POST",
+                headers: {
+                    "X-CSRFToken": csrfToken,
+                    "X-Requested-With": "XMLHttpRequest"
+                }
+            });
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+            const data = await res.json();
             const recs = data.recommendations || [];
+
             if (!recs.length) {
                 statusEl.textContent = "No additional recommendations found.";
                 return;
             }
+
             statusEl.textContent = `Top ${recs.length} picks for {{ profile.major|escapejs }}`;
             listEl.innerHTML = recs.map((rec, idx) => `
                 <div style="background: #fff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 1rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem;">
@@ -134,10 +159,14 @@ document.addEventListener("DOMContentLoaded", function () {
                     selectEl.value = String(rec.suggested_semester_id);
                 }
             });
-        })
-        .catch(() => {
+        } catch (err) {
             statusEl.textContent = "Could not load recommendations right now.";
-        });
+        } finally {
+            isFetching = false;
+            recBtn.disabled = false;
+            recBtn.textContent = "AI Recommendations";
+        }
+    });
 });
 </script>
 {% endblock %}
