@@ -90,7 +90,7 @@ TIME_ZONE = "UTC"
 USE_I18N = True
 USE_TZ = True
 STATIC_URL = "/static/"
-STATICFILES_DIRS = [BASE_DIR / "ClassDistILL/ui-ux"]
+STATICFILES_DIRS = [BASE_DIR / "ClassDistILL/ui-ux/static"]
 STATIC_ROOT = BASE_DIR / "ClassDistILL/ui-ux/staticfiles"
 STATICFILES_STORAGE = "django.contrib.staticfiles.storage.ManifestStaticFilesStorage"
 
