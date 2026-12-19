@@ -109,7 +109,9 @@ Adding deterministic prerequisite gating (`_has_unmet_strict_prereqs()` with `en
 
 ## 5. Infrastructure, Scaling & Security Compliance
 
-### 5.1 & 5.2 Current Local Execution Environment (CPU-Only)
+### 5.1 Deployment
+
+### 5.2 Current Local Execution Environment (CPU-Only)
 
 | Component | Current Local Execution (CPU-Only) |
 | :--- | :--- |
